@@ -1,79 +1,29 @@
 ---
-title: 介绍
+title: hiddify跨平台代理工具
 type: docs
 ---
+## hiddify next介绍
 
-# 中文索引页
+[Hiddify Next](https://github.com/hiddify/hiddify-next) 是一款网络代理软件，旨在为用户提供更安全、快速和稳定的网络连接，特别是在受限环境下访问互联网,Hiddify Next 能够根据目标网站和网络内容进行智能分流，帮助用户自动选择最佳的连接方式，以便提升网络访问速度和减少延迟。该软件专注于提供高性能的网络代理服务，支持多种优化手段，确保代理连接的稳定性，适用于各种网络环境。Hiddify Next 支持 V2Ray 协议，能够处理多种网络连接类型，包括 WebSocket、HTTP/2、gRPC、QUIC 等，提供灵活和强大的代理服务。他也支持Shadowsocks 、Trojan 、OpenVPN 、WireGuard、hysteria2、 vless、vmess等协议。Hiddify Next 是一款功能全面的网络代理软件，适合对安全性、隐私和网络访问速度有高需求的用户。在网络审查较严格的地区，Hiddify Next 能够帮助用户绕过防火墙，访问被限制的内容。通过智能分流和高效的协议选择，Hiddify Next 还能帮助用户在较慢或不稳定的网络环境中加速访问国际网络。
 
-{{< columns >}}
-## Astris ipse furtiva
+## hiddify next支持哪些平台
 
-Est in vagis et Pittheus tu arge accipiter regia iram vocatur nurus. Omnes ut
-olivae sensit **arma sorori** deducit, inesset **crudus**, ego vetuere aliis,
-modo arsit? Utinam rapta fiducia valuere litora _adicit cursu_, ad facies
-
-<--->
-
-## Suis quot vota
-
-Ea _furtique_ risere fratres edidit terrae magis. Colla tam mihi tenebat:
-miseram excita suadent es pecudes iam. Concilio _quam_ velatus posset ait quod
-nunc! Fragosis suae dextra geruntur functus vulgata.
-{{< /columns >}}
+Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不同操作系统下的用户使用。
 
 
-## Tempora nisi nunc
+## hiddify next下载地址
 
-Lorem **markdownum** emicat gestu. Cannis sol pressit ducta. **Est** Idaei,
-tremens ausim se tutaeque, illi ulnis hausit, sed, lumina cutem. Quae avis
-sequens!
+| 序  号 | 平  台 | 软件名称 | 下载地址 | 软件内核 |
+|---|---|---|---|---|
+| 1 | 安 卓 | hiddify next | [点击下载](https://sing-box.info/soft/NB4A-1.3.1-armeabi-v7a.apk) | hiddify |
+| 2 | windows | hiddify next | [点击下载](https://u.pcloud.link/publink/show?code=XZ1mMO0ZeMqQNFwMHuJ8G4A79pebSJ5mag4k) | hiddify |
+| 3 | ios | stash | [点击下载](https://apps.apple.com/by/app/sing-box/id6451272673)  | stash |
+| 4 | mac | hiddify next | [点击下载](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | hiddify |
 
-    var panel = ram_design;
-    if (backup + system) {
-        file.readPoint = network_native;
-        sidebar_engine_device(cell_tftp_raster,
-                dual_login_paper.adf_vci.application_reader_design(
-                graphicsNvramCdma, lpi_footer_snmp, integer_model));
-    }
-    public_keyboard_docking += error.controller_gibibyte_plug.ip(4,
-            asciiPetaflops, software(supercomputer_compatible_status + 4));
-    dynamic_disk.indexModeLaptop = bufferTftpReality;
-    var export_vlog_sequence = trinitron_flowchart + supercomputer_cluster_rj(
-            -1, toolbar_powerpoint_query, -2 / multiprocessing_impression);
 
-## Locis suis novi cum suoque decidit eadem
+- hiddify next免费节点分享
+- 安卓手机hiddify next使用教程
+- windows电脑hiddify next使用方法
+- mac电脑hiddify next使用方法
+- iphone手机stash使用方法
 
-Idmoniae ripis, at aves, ali missa adest, ut _et autem_, et ab? Venit spes
-versus finis sermonibus patefecit murum nec est sine oculis. _Ille_ inmota
-macies domoque caelestia cadit tantummodo scelus procul, corde!
-
-1. Dolentem capi parte rostro alvum habentem pudor
-2. Fulgentia sanguine paret
-3. E punior consurgit lentus
-4. Vox hasta eras micantes
-
-## Facibus pharetrae indetonsusque indulsit sic incurrite foliis
-
-Nefandam et prisci palmas! Blandita cutis flectitur montis macies, te _nati_
-Latiis; turbaque inferias. Virginis tibi peracta avidusque facies caper nec, e
-at ademptae, mira.
-
-    direct *= font(inputScareware(sliHome), crossplatform.byte(
-            ppl_encryption.excel_e_rte(integratedModelModifier), timeVirtual,
-            floating_speakers.media_printer(us, yahoo, primaryPhp)));
-    friendly_metal_flatbed(cd, isoPrimaryStorage(reader), dmaMirrored);
-    if (parse_flash_cron.metalGif(1, adServiceDevice, utility)) {
-        adf -= operation_cdma_samba;
-        imapGif.switch += torrent;
-    } else {
-        pmu.disk_captcha = digital_ppp_pci + recursionTransistor(5, dram);
-        ajax_service += grayscalePythonLock;
-        google_scroll_capacity = ftp + engine_dslam_sidebar / tape - 1;
-    }
-    drive_rw = zipTftp;
-    var suffix = software_router_extension.dimm_ddr(-5,
-            kernel_digital_minisite);
-
-Vocavit toto; alas **mitis** maestus in liquidarum ab legi finitimosque dominam
-tibi subitus; Orionis vertitur nota. Currere alti etiam seroque cernitis
-innumeris miraturus amplectique collo sustinet quemque! Litora ante turba?
