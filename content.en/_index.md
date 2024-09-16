@@ -1,41 +1,26 @@
 ---
-title: Introduction
+title: Hiddify Next cross-platform proxy tool
 type: docs
 ---
-
-# Acerbo datus maxime
-
-{{< columns >}}
-## Astris ipse furtiva
-
-Est in vagis et Pittheus tu arge accipiter regia iram vocatur nurus. Omnes ut
-olivae sensit **arma sorori** deducit, inesset **crudus**, ego vetuere aliis,
-modo arsit? Utinam rapta fiducia valuere litora _adicit cursu_, ad facies
-
-<--->
-
-## Suis quot vota
-
-Ea _furtique_ risere fratres edidit terrae magis. Colla tam mihi tenebat:
-miseram excita suadent es pecudes iam. Concilio _quam_ velatus posset ait quod
-nunc! Fragosis suae dextra geruntur functus vulgata.
-{{< /columns >}}
+## Hiddify Next Introduction
 
 
-## Tempora nisi nunc
+[Hiddify Next](https://hiddify.com/) is a network proxy software that aims to provide users with a safer, faster and more stable network connection, especially for accessing the Internet in a restricted environment. Hiddify Next can intelligently divert traffic according to the target website and network content, helping users automatically select the best connection method to improve network access speed and reduce latency. The software focuses on providing high-performance network proxy services, supports a variety of optimization methods, ensures the stability of proxy connections, and is suitable for various network environments. Hiddify Next supports the [V2Ray](https://www.v2ray.com/en/) protocol and can handle a variety of network connection types, including WebSocket, HTTP/2, gRPC, QUIC, etc., providing flexible and powerful proxy services. It also supports [Shadowsocks](https://shadowsocks.org/), Trojan, OpenVPN, WireGuard, [hysteria2](https://v2.hysteria.network/), vless, vmess and other protocols. Hiddify Next is a full-featured network proxy software suitable for users with high demands for security, privacy and network access speed. In areas with strict network censorship, Hiddify Next can help users bypass firewalls and access restricted content. Through intelligent traffic diversion and efficient protocol selection, Hiddify Next can also help users speed up access to international networks in slow or unstable network environments.
 
-Lorem **markdownum** emicat gestu. Cannis sol pressit ducta. **Est** Idaei,
-tremens ausim se tutaeque, illi ulnis hausit, sed, lumina cutem. Quae avis
-sequens!
+## What platforms does hiddify next support?
 
-    var panel = ram_design;
-    if (backup + system) {
-        file.readPoint = network_native;
-        sidebar_engine_device(cell_tftp_raster,
-                dual_login_paper.adf_vci.application_reader_design(
-                graphicsNvramCdma, lpi_footer_snmp, integer_model));
-    }
+Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, and is suitable for users under different operating systems.
 
-## Locis suis novi cum suoque decidit eadem
+## Hiddify Next Download Address
 
-Idmoniae ripis, at aves, ali missa adest, ut _et autem_, et ab?
+| No. | platform | software | Download | Kernel |
+|---|---|---|---|---|
+| 1 | Android | hiddify next | [Click to download](https://drive.filen.io/d/91be60c6-eff5-4881-a006-6be823033649#JOggYfJVnRYO9sKhfdH3SeOGjOvMp1cP) | hiddify |
+| 2 | windows | hiddify next | [Click to download](https://drive.filen.io/d/be62920f-91a2-4be9-a035-4482faef17a0#P7GMSTDXtW7EtBylyGZuvftyKDtKXn1n) | hiddify |
+| 3 | ios | stash | [Click to download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
+| 4 | mac | hiddify next | [Click to download](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca) | hiddify |
+
+
+
+
+
