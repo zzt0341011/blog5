@@ -1,10 +1,12 @@
 ---
-title: hiddify跨平台代理工具
+title: hiddify next跨平台代理工具
 type: docs
 ---
-## hiddify next介绍
+## Hiddify Next 介绍
 
 [Hiddify Next](https://hiddify.com/) 是一款网络代理软件，旨在为用户提供更安全、快速和稳定的网络连接，特别是在受限环境下访问互联网,Hiddify Next 能够根据目标网站和网络内容进行智能分流，帮助用户自动选择最佳的连接方式，以便提升网络访问速度和减少延迟。该软件专注于提供高性能的网络代理服务，支持多种优化手段，确保代理连接的稳定性，适用于各种网络环境。Hiddify Next 支持 V2Ray 协议，能够处理多种网络连接类型，包括 WebSocket、HTTP/2、gRPC、QUIC 等，提供灵活和强大的代理服务。他也支持Shadowsocks 、Trojan 、OpenVPN 、WireGuard、hysteria2、 vless、vmess等协议。Hiddify Next 是一款功能全面的网络代理软件，适合对安全性、隐私和网络访问速度有高需求的用户。在网络审查较严格的地区，Hiddify Next 能够帮助用户绕过防火墙，访问被限制的内容。通过智能分流和高效的协议选择，Hiddify Next 还能帮助用户在较慢或不稳定的网络环境中加速访问国际网络。
+
+![hiddify-ios-001](https://hiddify.me/hiddify-ios-001.png)
 
 ## hiddify next支持哪些平台
 
@@ -20,6 +22,63 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 | 3 | ios | stash | [点击下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
 | 4 | mac | hiddify next | [点击下载](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca) | hiddify |
 
+## iphone版使用方法
+
+- 打开苹果商店，appstore
+
+![hiddify-ios-002](https://hiddify.me/hiddify-ios-002.png)
+
+- 登录美国id，如果没有[请点击这里购买一个](https://bnb.lat/buy/2)
+- 搜索hiddify
+
+![hiddify-ios-003](https://hiddify.me/hiddify-ios-003.png)
+
+- 这个软件是免费的，点击小云朵，进行下载安装
+
+![hiddify-ios-004](https://hiddify.me/hiddify-ios-004.png)
+
+- 安装完以后，打开hiddify
+
+![hiddify-ios-005](https://hiddify.me/hiddify-ios-005.png)
+
+- 点击允许
+
+![hiddify-ios-006](https://hiddify.me/hiddify-ios-006.png)
+
+
+- 关闭分析，并且将地区设置为美国
+- 不设置后期上网会很卡
+
+![hiddify-ios-007](https://hiddify.me/hiddify-ios-007.png)
+
+- 点击开始，来到hiddify的主界面
+
+
+![hiddify-ios-008](https://hiddify.me/hiddify-ios-008.png)
+
+- 点击配置文件，添加节点
+
+![hiddify-ios-009](https://hiddify.me/hiddify-ios-009.png)
+
+- 点击软件界面的加号，添加节点
+- 这里支持机场订阅连接，老牌机场推荐：[魔戒](https://www.mojie.me/#/register?code=BpCuERz0)、[宝贝云](https://bby011.com/#/register?code=8xTTMr2f)等
+
+![hiddify-ios-009](https://hiddify.me/hiddify-ios-0091.png)
+
+- 添加订阅连接成功
+
+![hiddify-ios-009](https://hiddify.me/hiddify-ios-0092.png)
+
+- 点击主页，再点击连接，即可使用网络
+
+![hiddify-ios-009](https://hiddify.me/hiddify-ios-0093.png)
+
+![hiddify-ios-009](https://hiddify.me/hiddify-ios-0093.png)
+
+- 如果觉得机场不安全，也可以使用独享的节点
+- 点击加号，扫码导入
+
+![v2box介绍](https://v2box.pro/img/v2box-en00005.jpg)
 
 - [hiddify next免费节点分享](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
 - [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
