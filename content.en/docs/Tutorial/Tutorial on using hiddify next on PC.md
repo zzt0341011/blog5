@@ -30,4 +30,9 @@
 
 ![hiddifyme001](https://hiddify.me/img/hiddifyme003.png)
 
+- [Tutorial hiddify next free node sharing](https://hiddify.me/docs/Tutorial/hiddify-next-free-node-sharing/)
+- [How to use stash on iPhone](https://hiddify.me/docs/Tutorial/How-to-use-stash-on-iPhone/)
+- [Tutorial on using Hiddify Next on Android phones](https://hiddify.me/docs/Tutorial/Tutorial-on-using-Hiddify-Next-on-Android-phones/)
+- [$5 per year VPN node](https://bnb.lat/buy/1)
+
 

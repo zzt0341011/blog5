@@ -30,3 +30,8 @@ Supports multiple protocols such as Shadowsocks, ShadowsocksR, Vmess, Socks5, VL
 ## Step 5. Return to the home page and click Start to use it.
 
 ![stash的使用1](https://hiddify.me/img/stash使用5.png)
+
+- [Tutorial hiddify next free node sharing](https://hiddify.me/docs/Tutorial/hiddify-next-free-node-sharing/)
+- [Tutorial on using Hiddify Next on Android phones](https://hiddify.me/docs/Tutorial/Tutorial-on-using-Hiddify-Next-on-Android-phones/)
+- [Tutorial on using hiddify next on PC](https://hiddify.me/docs/Tutorial/Tutorial-on-using-hiddify-next-on-PC/)
+- [$5 per year VPN node](https://bnb.lat/buy/1)
