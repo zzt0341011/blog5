@@ -20,6 +20,14 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 | 3 | ios | stash | [Click to download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
 | 4 | mac | hiddify next | [Click to download](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca) | hiddify |
 
+## Get a stable VPN node for only $5 a year
+
+1. Download and register cryptocurrency exchanges, such as [OKX](https://chouyi.blue/join/70251770) and Bitget
+2. Buy cryptocurrencies, such as: USDT, USDC
+3. Pay me USDT, select trc20 network：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
+4. USDC payment address, network select polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
+5. Send me an email，leeulen60@gmail.com  I will send you VPN nodes in five countries with unlimited traffic
+
 ## How to use the iPhone version
 
 - Open the Apple Store, appstore

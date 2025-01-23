@@ -22,6 +22,14 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 | 3 | ios | stash | [点击下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
 | 4 | mac | hiddify next | [点击下载](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca) | hiddify |
 
+## 获得稳定的vpn节点，1年只要5美金
+
+1. 下载和注册加密货币交易所，比如[okx](https://chouyi.blue/join/70251770)、bitget
+2. 购买加密货币，比如:USDT、USDC
+3. 向我付款USDT，网络选择trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
+4. USDC付款地址，网络选择polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
+5. 发送邮件给我，leeulen60@gmail.com  我会将五个国家的vpn节点发给你，无限流量
+
 ## iphone版使用方法
 
 - 打开苹果商店，appstore
@@ -29,6 +37,7 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 ![hiddify-ios-002](https://hiddify.me/img/hiddify-ios-002.png)
 
 - 登录美国id，如果没有[请点击这里购买一个](https://bnb.lat/buy/2)
+
 - 搜索hiddify
 
 ![hiddify-ios-003](https://hiddify.me/img/hiddify-ios-003.png)
