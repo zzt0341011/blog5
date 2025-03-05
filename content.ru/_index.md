@@ -1,79 +1,100 @@
 ---
-title: Введение
+title: Hiddify Next кроссплатформенный прокси-инструмент
 type: docs
 ---
-
-# Стартовая страница на русском языке
-
-{{< columns >}}
-## Astris ipse furtiva
-
-Est in vagis et Pittheus tu arge accipiter regia iram vocatur nurus. Omnes ut
-olivae sensit **arma sorori** deducit, inesset **crudus**, ego vetuere aliis,
-modo arsit? Utinam rapta fiducia valuere litora _adicit cursu_, ad facies
-
-<--->
-
-## Suis quot vota
-
-Ea _furtique_ risere fratres edidit terrae magis. Colla tam mihi tenebat:
-miseram excita suadent es pecudes iam. Concilio _quam_ velatus posset ait quod
-nunc! Fragosis suae dextra geruntur functus vulgata.
-{{< /columns >}}
+## Введение в Hiddify Далее
 
 
-## Tempora nisi nunc
 
-Lorem **markdownum** emicat gestu. Cannis sol pressit ducta. **Est** Idaei,
-tremens ausim se tutaeque, illi ulnis hausit, sed, lumina cutem. Quae avis
-sequens!
 
-    var panel = ram_design;
-    if (backup + system) {
-        file.readPoint = network_native;
-        sidebar_engine_device(cell_tftp_raster,
-                dual_login_paper.adf_vci.application_reader_design(
-                graphicsNvramCdma, lpi_footer_snmp, integer_model));
-    }
-    public_keyboard_docking += error.controller_gibibyte_plug.ip(4,
-            asciiPetaflops, software(supercomputer_compatible_status + 4));
-    dynamic_disk.indexModeLaptop = bufferTftpReality;
-    var export_vlog_sequence = trinitron_flowchart + supercomputer_cluster_rj(
-            -1, toolbar_powerpoint_query, -2 / multiprocessing_impression);
+[Hiddify Next](https://hiddify.com/) — это программное обеспечение сетевого прокси, разработанное для предоставления пользователям более безопасного, быстрого и стабильного сетевого соединения, особенно для доступа к Интернету в ограниченной среде. Hiddify Next может интеллектуально перенаправлять трафик на основе целевого веб-сайта и сетевого контента, помогая пользователям автоматически выбирать лучший метод подключения для увеличения скорости доступа к сети и сокращения задержек. Программное обеспечение ориентировано на предоставление высокопроизводительных сетевых прокси-сервисов, поддерживает несколько методов оптимизации, обеспечивает стабильность прокси-подключений и подходит для различных сетевых сред. Hiddify Next поддерживает протокол V2Ray и может обрабатывать несколько типов сетевых подключений, включая WebSocket, HTTP/2, gRPC, QUIC и т. д., предоставляя гибкие и мощные прокси-сервисы. Он также поддерживает такие протоколы, как Shadowsocks, Trojan, OpenVPN, WireGuard, hysteria2, vless, vmess и т. д. Hiddify Next — это полнофункциональное программное обеспечение веб-прокси, подходящее для пользователей, предъявляющих высокие требования к безопасности, конфиденциальности и скорости доступа к сети. В регионах со строгой интернет-цензурой Hiddify Next может помочь пользователям обойти брандмауэры и получить доступ к ограниченному контенту. Благодаря интеллектуальному перенаправлению трафика и эффективному выбору протоколов Hiddify Next также может помочь пользователям ускорить доступ к международным сетям в медленных или нестабильных сетевых средах.
 
-## Locis suis novi cum suoque decidit eadem
+![hiddify-ios-001](https://hiddify.me/img/hiddify-ios-001.png)
 
-Idmoniae ripis, at aves, ali missa adest, ut _et autem_, et ab? Venit spes
-versus finis sermonibus patefecit murum nec est sine oculis. _Ille_ inmota
-macies domoque caelestia cadit tantummodo scelus procul, corde!
+## Какие платформы поддерживает hiddify next?
 
-1. Dolentem capi parte rostro alvum habentem pudor
-2. Fulgentia sanguine paret
-3. E punior consurgit lentus
-4. Vox hasta eras micantes
+Hiddify Next поддерживает несколько платформ, включая Windows, Linux и macOS, и подходит для пользователей разных операционных систем.
 
-## Facibus pharetrae indetonsusque indulsit sic incurrite foliis
 
-Nefandam et prisci palmas! Blandita cutis flectitur montis macies, te _nati_
-Latiis; turbaque inferias. Virginis tibi peracta avidusque facies caper nec, e
-at ademptae, mira.
+## Hiddify Следующий адрес загрузки
 
-    direct *= font(inputScareware(sliHome), crossplatform.byte(
-            ppl_encryption.excel_e_rte(integratedModelModifier), timeVirtual,
-            floating_speakers.media_printer(us, yahoo, primaryPhp)));
-    friendly_metal_flatbed(cd, isoPrimaryStorage(reader), dmaMirrored);
-    if (parse_flash_cron.metalGif(1, adServiceDevice, utility)) {
-        adf -= operation_cdma_samba;
-        imapGif.switch += torrent;
-    } else {
-        pmu.disk_captcha = digital_ppp_pci + recursionTransistor(5, dram);
-        ajax_service += grayscalePythonLock;
-        google_scroll_capacity = ftp + engine_dslam_sidebar / tape - 1;
-    }
-    drive_rw = zipTftp;
-    var suffix = software_router_extension.dimm_ddr(-5,
-            kernel_digital_minisite);
+| Серийный номер | платформа | Название программного обеспечения | Скачать | Ядро программного обеспечения |
+|---|---|---|---|---|
+| 1 | андроид | hiddify next | [Нажмите, чтобы загрузить](https://pan1.mene.lol/s/M3of6) | hiddify |
+| 2 | windows | hiddify next | [Нажмите, чтобы загрузить](https://pan1.mene.lol/s/jOAia) | hiddify |
+| 3 | ios | stash | [Нажмите, чтобы загрузить](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
+| 4 | mac | hiddify next | [Нажмите, чтобы загрузить](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
-Vocavit toto; alas **mitis** maestus in liquidarum ab legi finitimosque dominam
-tibi subitus; Orionis vertitur nota. Currere alti etiam seroque cernitis
-innumeris miraturus amplectique collo sustinet quemque! Litora ante turba?
+## Получите стабильный VPN-узел всего за 5 долларов в год
+
+1. Загрузите и зарегистрируйтесь на криптовалютных биржах，например[okx](https://chouyi.blue/join/70251770)、bitget
+2. Купить криптовалюту，например:USDT、USDC
+3. Заплати мнеUSDT，Выбор сетиtrc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
+4. USDCАдрес для оплаты，Выбор сетиpolygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
+5. Напишите мне письмо，leeulen60@gmail.com  Я отправлю вам VPN-узлы в восьми странах с неограниченным трафиком.
+
+## Как использовать версию для iPhone
+
+- Открыть магазин Apple，appstore
+
+![hiddify-ios-002](https://hiddify.me/img/hiddify-ios-002.png)
+
+- 登录美国id，如果没有[请点击这里购买一个](https://bnb.lat/buy/2)
+
+- Поиск скрытый
+
+![hiddify-ios-003](https://hiddify.me/img/hiddify-ios-003.png)
+
+- Это программное обеспечение бесплатное. Нажмите на маленькое облако, чтобы загрузить и установить его.
+
+![hiddify-ios-004](https://hiddify.me/img/hiddify-ios-004.png)
+
+- После установки откройте hiddify
+
+![hiddify-ios-005](https://hiddify.me/img/hiddify-ios-005.png)
+
+- Нажмите «Разрешить».
+
+![hiddify-ios-006](https://hiddify.me/img/hiddify-ios-006.png)
+
+
+- Отключите анализ и установите регион на США.
+- Если вы этого не настроите, Интернет будет очень медленным.
+
+![hiddify-ios-007](https://hiddify.me/img/hiddify-ios-007.png)
+
+- Нажмите «Пуск», чтобы перейти к основному интерфейсу hiddify.
+
+
+![hiddify-ios-008](https://hiddify.me/img/hiddify-ios-008.png)
+
+- Нажмите на файл конфигурации, чтобы добавить узел.
+
+![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-009.png)
+
+- Нажмите на знак «плюс» в интерфейсе программного обеспечения, чтобы добавить узел.
+- Здесь поддерживается подключение к аэропортовой подписке
+
+![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
+
+- Успешно добавлено подключение к подписке
+
+![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0092.png)
+
+- Нажмите «Домой», затем нажмите «Подключиться», чтобы использовать сеть.
+
+![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0093.png)
+
+![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0093.png)
+
+- Если вы считаете, что аэропорт небезопасен, вы также можете использовать выделенный узел.
+- Нажмите на знак «плюс» и отсканируйте QR-код для импорта.
+
+![vpn node](https://v2box.pro/img/v2box-en00005.jpg)
+
+- [hiddify next免费节点分享](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
+- [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [电脑hiddify next使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [iphone手机stash使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
+- [5USDT1年，无限流量](https://bnb.lat/buy/3)
+
