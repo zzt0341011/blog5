@@ -30,9 +30,9 @@
 
 ![hiddifyme001](https://hiddify.me/img/hiddifyme003.png)
 
-- [hiddify next免费节点分享](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
-- [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
-- [iphone手机stash使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
-- [5USDT1年，无限流量](https://bnb.lat/buy/3)
+- [hiddify следующий бесплатный узел совместного использования](https://hiddify.me/ru/docs/%D1%81%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/hiddify-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE/)
 
+- [Как использовать hiddify next на вашем компьютере](https://hiddify.me/ru/docs/%D1%81%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-hiddify-next-%D0%BD%D0%B0-%D0%9F%D0%9A/)
+- [Как использовать тайник на iPhone](https://hiddify.me/ru/docs/%D1%81%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA-%D0%BD%D0%B0-iPhone/)
+- [Использование hiddify на телефонах Android](https://hiddify.me/ru/docs/%D1%81%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-Hiddify-Next-%D0%BD%D0%B0-%D1%82/)
 
