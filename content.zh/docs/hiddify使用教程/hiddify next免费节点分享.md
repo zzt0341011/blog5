@@ -36,7 +36,7 @@ ss://YWVzLTI1Ni1nY206UUYzNzdHR1EwMFJBVENNSw==@8tv68qhq.slashdevslashnetslashtun.
 
 ## 获得稳定的vpn节点，1年只要5美金
 
-1. 下载和注册加密货币交易所，比如[okx](https://chouyi.blue/join/70251770)、bitget
+1. 下载和注册加密货币交易所，比如[okx](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)、bitget
 2. 购买加密货币，比如:USDT、USDC
 3. 向我付款USDT，网络选择trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
 4. USDC付款地址，网络选择polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e

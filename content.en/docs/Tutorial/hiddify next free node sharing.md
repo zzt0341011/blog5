@@ -37,7 +37,7 @@ ss://YWVzLTI1Ni1nY206UUYzNzdHR1EwMFJBVENNSw==@8tv68qhq.slashdevslashnetslashtun.
 
 ## Get a stable VPN node for only $5 a year
 
-1. Download and register cryptocurrency exchanges, such as [OKX](https://chouyi.blue/join/70251770) and Bitget
+1. Download and register cryptocurrency exchanges, such as [OKX](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/) and Bitget
 2. Buy cryptocurrencies, such as: USDT, USDC
 3. Pay me USDT, select trc20 network：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
 4. USDC payment address, network select polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e

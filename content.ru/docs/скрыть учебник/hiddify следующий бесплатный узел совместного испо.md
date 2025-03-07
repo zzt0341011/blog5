@@ -36,7 +36,7 @@ ss://YWVzLTI1Ni1nY206UUYzNzdHR1EwMFJBVENNSw==@8tv68qhq.slashdevslashnetslashtun.
 
 ## Получите стабильный VPN-узел всего за 5 долларов в год
 
-1. Загрузите и зарегистрируйтесь на криптовалютных биржах，например[okx](https://chouyi.blue/join/70251770)、bitget
+1. Загрузите и зарегистрируйтесь на криптовалютных биржах，например[okx](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)、bitget
 2. Купить криптовалюту，например:USDT、USDC
 3. Заплати мнеUSDT，Выбор сетиtrc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
 4. USDCАдрес для оплаты，Выбор сетиpolygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
