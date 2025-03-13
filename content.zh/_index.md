@@ -28,7 +28,7 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 2. 购买加密货币，比如:USDT、USDC
 3. 向我付款USDT，网络选择trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
 4. USDC付款地址，网络选择polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
-5. 发送邮件给我，leeulen60@gmail.com  我会将五个国家的vpn节点发给你，无限流量
+5. 发送邮件给我，leeulen60@gmail.com  我会将八个国家的vpn节点发给你，无限流量
 
 ## iphone版使用方法
 
@@ -75,6 +75,9 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
 
 - 添加订阅连接成功
+- 测试节点，可扫码导入
+
+![hiddify vpn node](https://hiddify.me/img/hiddify1-en00005.jpg)
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0092.png)
 
