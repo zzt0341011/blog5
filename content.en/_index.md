@@ -71,6 +71,9 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
 
 - Add subscription connection successfully
+- Test node, you can scan the code to import
+
+![hiddify vpn node](https://hiddify.me/img/hiddify1-en00005.jpg)
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0092.png)
 
