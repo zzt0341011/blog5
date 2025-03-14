@@ -23,7 +23,8 @@
 
 ![stash का उपयोग 5](https://hiddify.me/img/stash使用5.png)
 
-- [हिडिफाई नेक्स्ट मुफ्त नोड साझाकरण](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
-- [एंड्रॉयड फोन हिडिफाई नेक्स्ट उपयोग ट्यूटोरियल](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
-- [कंप्यूटर हिडिफाई नेक्स्ट उपयोग विधि](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [हिडिफाई नेक्स्ट मुफ्त नोड साझाकरण](https://hiddify.me/hi/docs/hiddify-%E0%A4%85%E0%A4%97%E0%A4%B2%E0%A4%BE-%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4-%E0%A4%A8%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A4%BE%E0%A4%9D%E0%A4%BE%E0%A4%95%E0%A4%B0%E0%A4%A3/)
+- [एंड्रॉयड फोन हिडिफाई नेक्स्ट उपयोग ट्यूटोरियल](https://hiddify.me/hi/docs/%E0%A4%8F%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%A1-%E0%A4%AB%E0%A5%8B%E0%A4%A8-%E0%A4%AA%E0%A4%B0-Hiddify-Next-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82/)
+- [कंप्यूटर हिडिफाई नेक्स्ट उपयोग विधि](https://hiddify.me/hi/docs/%E0%A4%AA%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A4%AA%E0%A4%B0-hiddify-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B2/)
+- [iPhone फोन स्टैश उपयोग विधि](https://hiddify.me/hi/docs/iPhone-%E0%A4%AA%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%B6-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82/)
 - [5 USDT 1 साल, असीमित ट्रैफिक](https://bnb.lat/buy/3)
