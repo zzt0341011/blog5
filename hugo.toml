@@ -36,6 +36,11 @@ enableGitInfo = true
   contentDir = 'content.zh'
   weight = 3
 
+[languages.hi]
+  languageName = 'हिन्दी'
+  contentDir = 'content.hi'
+  weight = 4
+
 [menu]
 # [[menu.before]]
 [[menu.after]]
