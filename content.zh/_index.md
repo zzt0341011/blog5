@@ -17,18 +17,17 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 | 序  号 | 平  台 | 软件名称 | 下载地址 | 软件内核 |
 |---|---|---|---|---|
-| 1 | 安 卓 | hiddify next | [点击下载](https://drive.filen.io/d/91be60c6-eff5-4881-a006-6be823033649#JOggYfJVnRYO9sKhfdH3SeOGjOvMp1cP) | hiddify |
-| 2 | windows | hiddify next | [点击下载](https://drive.filen.io/d/be62920f-91a2-4be9-a035-4482faef17a0#P7GMSTDXtW7EtBylyGZuvftyKDtKXn1n) | hiddify |
+| 1 | 安 卓 | hiddify next | [点击下载](https://pan1.mene.lol/s/M3of6) | hiddify |
+| 2 | windows | hiddify next | [点击下载](https://pan1.mene.lol/s/jOAia) | hiddify |
 | 3 | ios | stash | [点击下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
-| 4 | mac | hiddify next | [点击下载](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca) | hiddify |
+| 4 | mac | hiddify next | [点击下载](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
 ## 获得稳定的vpn节点，1年只要5美金
 
-1. 下载和注册加密货币交易所，比如[okx](https://chouyi.blue/join/70251770)、bitget
-2. 购买加密货币，比如:USDT、USDC
+1. 下载和注册加密货币交易所，比如[okx](https://okx.com/join/70251770)、[bitget](https://www.bybitglobal.com/invite?ref=WDN3GR)
+2. 购买加密货币，比如:USDT
 3. 向我付款USDT，网络选择trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-4. USDC付款地址，网络选择polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
-5. 发送邮件给我，leeulen60@gmail.com  我会将八个国家的vpn节点发给你，无限流量
+4. 发送邮件给我，leeulen60@gmail.com  我会将八个国家的vpn节点发给你，无限流量
 
 ## iphone版使用方法
 

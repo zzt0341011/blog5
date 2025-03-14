@@ -36,10 +36,9 @@ ss://YWVzLTI1Ni1nY206UUYzNzdHR1EwMFJBVENNSw==@8tv68qhq.slashdevslashnetslashtun.
 
 ## 获得稳定的vpn节点，1年只要5美金
 
-1. 下载和注册加密货币交易所，比如[okx](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)、bitget
-2. 购买加密货币，比如:USDT、USDC
+1. 下载和注册加密货币交易所，比如[okx](https://okx.com/join/70251770)、[bitget](https://www.bybitglobal.com/invite?ref=WDN3GR)
+2. 购买加密货币，比如:USDT
 3. 向我付款USDT，网络选择trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-4. USDC付款地址，网络选择polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
 5. 发送邮件给我，leeulen60@gmail.com  我会将八个国家的vpn节点发给你，无限流量
 
 - [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)

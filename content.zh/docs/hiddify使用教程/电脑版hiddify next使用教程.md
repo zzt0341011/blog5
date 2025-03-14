@@ -4,17 +4,16 @@
 
 [官方下载地址](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-Windows-Setup-x64.exe)
 
-[网盘下载地址1](https://u.pcloud.link/publink/show?code=XZ54jU0ZOMDLHoIFtN0tTXbBP05OhLhJYJhk)
+[网盘下载地址1](https://pan1.mene.lol/s/jOAia)
 
-[网盘下载地址2](https://drive.filen.io/d/be62920f-91a2-4be9-a035-4482faef17a0#P7GMSTDXtW7EtBylyGZuvftyKDtKXn1n)
+
 
 - mac版hiddify next下载地址
 
 [官方下载地址](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-MacOS.dmg)
 
-[网盘下载地址1](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca)
+[网盘下载地址1](https://pan1.mene.lol/s/1lLiX)
 
-[网盘下载地址2](https://u.pcloud.link/publink/show?code=XZN8jU0Z38ln57SI2Y7askCEUwa8I74JnUUy)
 
 ## 导入免费节点
 
@@ -29,5 +28,10 @@
 - 返回首页，点击连接，即可使用
 
 ![hiddifyme001](https://hiddify.me/img/hiddifyme003.png)
+
+- [hiddify next免费节点分享](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
+- [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [iphone手机stash使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
+- [5USDT1年，无限流量](https://bnb.lat/buy/3)
 
 
