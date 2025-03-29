@@ -1,6 +1,6 @@
-## 免费hiddify节点，2025年3月22日更新
+## 免费hiddify next节点，2025年3月28日更新
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
-- leeulen60@gmail.com
+### [八国稳定节点 年费5USDT](https://pay.v2box.pro)
 
 ```
 vless://e657e5fb-c417-4d3f-d84e-a3a8f010f9fa@31.59.111.49:33718?encryption=none&flow=xtls-rprx-vision&security=reality&sni=icloud.cdn-apple.com&fp=chrome&pbk=g1f1wLjim5gOVGnI5LGUV0dL4iFXPoiepOPZfSxJe14&type=tcp&headerType=none#US01
@@ -42,4 +42,4 @@ vless://ea286109-d20f-415e-849e-4af20ab04b65@15.204.165.210:443?encryption=none&
 - [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 - [电脑hiddify next使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 - [iphone手机stash使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
-- [5USDT1年，无限流量](https://bnb.lat/buy/3)
+- [5USDT1年，无限流量](https://pay.v2box.pro)

@@ -7,6 +7,7 @@
 
 
 ## 安卓手机导入hiddify next 节点
+## [5USDT1年，无限流量](https://bnb.lat/buy/3)
 
 - [点击这里，复制免费节点](https://hiddify.me/docs/shortcodes/hiddify-next-free-node-sharing/)
 
@@ -31,4 +32,4 @@
 
 - [电脑hiddify next使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 - [iphone手机stash使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
-- [5USDT1年，无限流量](https://bnb.lat/buy/3)
+

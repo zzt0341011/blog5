@@ -25,13 +25,7 @@ Hiddify Next поддерживает несколько платформ, вк�
 | 3 | ios | stash | [Нажмите, чтобы загрузить](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
 | 4 | mac | hiddify next | [Нажмите, чтобы загрузить](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
-## Получите стабильный VPN-узел всего за 5 долларов в год
-
-1. Загрузите и зарегистрируйтесь на криптовалютных биржах，например[okx](https://chouyi.blue/join/70251770)、bitget
-2. Купить криптовалюту，например:USDT、USDC
-3. Заплати мнеUSDT，Выбор сетиtrc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-4. USDCАдрес для оплаты，Выбор сетиpolygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
-5. Напишите мне письмо，leeulen60@gmail.com  Я отправлю вам VPN-узлы в восьми странах с неограниченным трафиком.
+## [VPN-узлы в восьми странах, годовая плата 5USDT](https://pay.v2box.pro)
 
 ## Как использовать версию для iPhone
 

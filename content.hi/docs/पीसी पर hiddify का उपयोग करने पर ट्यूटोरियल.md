@@ -13,6 +13,7 @@
 [नेटवर्क डिस्क डाउनलोड पता 1](https://pan1.mene.lol/s/1lLiX)
 
 ## मुफ्त नोड आयात करें
+## [आठ देशों में VPN नोड्स, वार्षिक शुल्क 5USDT](https://pay.v2box.pro)
 
 - सॉफ्टवेयर खोलने के बाद, सबसे पहले [मुफ्त हिडिफाई नोड](https://hiddify.me/docs/shortcodes/hiddify-next-free-node-sharing/) कॉपी करें
 

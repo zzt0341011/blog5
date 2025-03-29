@@ -15,18 +15,13 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 
 | No. | platform | software | Download | Kernel |
 |---|---|---|---|---|
-| 1 | Android | hiddify next | [Click to download](https://drive.filen.io/d/91be60c6-eff5-4881-a006-6be823033649#JOggYfJVnRYO9sKhfdH3SeOGjOvMp1cP) | hiddify |
-| 2 | windows | hiddify next | [Click to download](https://drive.filen.io/d/be62920f-91a2-4be9-a035-4482faef17a0#P7GMSTDXtW7EtBylyGZuvftyKDtKXn1n) | hiddify |
+| 1 | Android | hiddify next | [Click to download](https://pan1.mene.lol/s/M3of6) | hiddify |
+| 2 | windows | hiddify next | [Click to download](https://pan1.mene.lol/s/jOAia) | hiddify |
 | 3 | ios | stash | [Click to download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
-| 4 | mac | hiddify next | [Click to download](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca) | hiddify |
+| 4 | mac | hiddify next | [Click to download](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
-## Get a stable VPN node for only $5 a year
+## [Get a stable VPN node for only $5 a year](https://pay.v2box.pro)
 
-1. Download and register cryptocurrency exchanges, such as [OKX](https://chouyi.blue/join/70251770) and Bitget
-2. Buy cryptocurrencies, such as: USDT, USDC
-3. Pay me USDT, select trc20 network：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-4. USDC payment address, network select polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
-5. Send me an email，leeulen60@gmail.com  I will send you VPN nodes in five countries with unlimited traffic
 
 ## How to use the iPhone version
 
@@ -34,7 +29,7 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 
 ![hiddify-ios-002](https://hiddify.me/img/hiddify-ios-002.png)
 
-- [Log in with a US ID. If you don't have one, click here to buy one.](https://bnb.lat/buy/2)
+- [Log in with a US ID. If you don't have one, click here to buy one.](https://pay.v2box.pro)
 - Search hiddify
 
 ![hiddify-ios-003](https://hiddify.me/img/hiddify-ios-003.png)
@@ -92,7 +87,7 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 - [How to use stash on iPhone](https://hiddify.me/docs/Tutorial/How-to-use-stash-on-iPhone/)
 - [Tutorial on using Hiddify Next on Android phones](https://hiddify.me/docs/Tutorial/Tutorial-on-using-Hiddify-Next-on-Android-phones/)
 - [Tutorial on using hiddify next on PC](https://hiddify.me/docs/Tutorial/Tutorial-on-using-hiddify-next-on-PC/)
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://pay.v2box.pro)
 
 
 

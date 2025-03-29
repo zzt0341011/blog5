@@ -7,6 +7,7 @@
 [Адрес загрузки сетевого диска2](https://pan1.mene.lol/s/M3of6)
 
 ## Импортируйте следующий узел hiddify в телефон Android
+## [VPN-узлы в восьми странах, годовая плата 5USDT](https://pay.v2box.pro)
 
 - [Нажмите здесь, чтобы скопировать бесплатный узел](https://hiddify.me/docs/shortcodes/hiddify-next-free-node-sharing/)
 

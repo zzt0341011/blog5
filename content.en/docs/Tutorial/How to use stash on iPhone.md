@@ -34,4 +34,4 @@ Supports multiple protocols such as Shadowsocks, ShadowsocksR, Vmess, Socks5, VL
 - [Tutorial hiddify next free node sharing](https://hiddify.me/docs/Tutorial/hiddify-next-free-node-sharing/)
 - [Tutorial on using Hiddify Next on Android phones](https://hiddify.me/docs/Tutorial/Tutorial-on-using-Hiddify-Next-on-Android-phones/)
 - [Tutorial on using hiddify next on PC](https://hiddify.me/docs/Tutorial/Tutorial-on-using-hiddify-next-on-PC/)
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [Unlimited traffic, stable and fast, 5 USDT per year](https://pay.v2box.pro)

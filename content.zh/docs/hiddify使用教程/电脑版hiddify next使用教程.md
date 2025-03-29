@@ -16,6 +16,7 @@
 
 
 ## 导入免费节点
+## [5USDT1年，无限流量](https://bnb.lat/buy/3)
 
 - 打开软件以后，首先复制[免费hiddify节点](https://hiddify.me/docs/shortcodes/hiddify-next-free-node-sharing/)
 

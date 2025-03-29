@@ -1,4 +1,5 @@
 ## एंड्रॉयड फोन पर हिडिफाई नेक्स्ट डाउनलोड करें
+## [आठ देशों में VPN नोड्स, वार्षिक शुल्क 5USDT](https://pay.v2box.pro)
 
 [आधिकारिक डाउनलोड पता](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-Android-universal.apk)
 

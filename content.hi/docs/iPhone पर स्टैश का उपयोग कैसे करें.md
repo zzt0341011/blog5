@@ -1,7 +1,9 @@
 ऐप्पल ऐप [stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) मैक और आईओएस प्लेटफॉर्म के लिए एक नेटवर्क प्रॉक्सी सॉफ्टवेयर है, जिसमें बहुत सारी सुविधाएँ हैं और इसकी विशेषताएँ बहुत शक्तिशाली हैं। यह clash कर्नेल पर आधारित है।  
 यह Shadowsocks, ShadowsocksR, Vmess, Socks5, VLESS, HTTP, [WireGuard](https://github.com/WireGuard), HTTPS, Trojan, hysteria2 आदि कई प्रोटोकॉल का समर्थन करता है। आईओएस प्लेटफॉर्म पर यह सॉफ्टवेयर हालांकि 3.99 अमेरिकी डॉलर में उपलब्ध है, जबकि [shadowrocket छोटा रॉकेट](https://apps.apple.com/us/app/shadowrocket/id932747118) केवल 2.99 अमेरिकी डॉलर में मिलता है, लेकिन छोटा रॉकेट वर्तमान में लोकप्रिय प्रोटोकॉल hysteria2 का अच्छी तरह समर्थन नहीं करता, इसलिए stash का उपयोग करने की सिफारिश की जाती है।
 
+
 ## पहला कदम, [ऐप्पल ऐप स्टोर खोलें और stash डाउनलोड करें](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)
+## [आठ देशों में VPN नोड्स, वार्षिक शुल्क 5USDT](https://pay.v2box.pro)
 
 ![stash का उपयोग 1](https://hiddify.me/img/stash使用1.png)
 
@@ -27,4 +29,3 @@
 - [एंड्रॉयड फोन हिडिफाई नेक्स्ट उपयोग ट्यूटोरियल](https://hiddify.me/hi/docs/%E0%A4%8F%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%A1-%E0%A4%AB%E0%A5%8B%E0%A4%A8-%E0%A4%AA%E0%A4%B0-Hiddify-Next-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82/)
 - [कंप्यूटर हिडिफाई नेक्स्ट उपयोग विधि](https://hiddify.me/hi/docs/%E0%A4%AA%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A4%AA%E0%A4%B0-hiddify-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B2/)
 - [iPhone फोन स्टैश उपयोग विधि](https://hiddify.me/hi/docs/iPhone-%E0%A4%AA%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%B6-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82/)
-- [5 USDT 1 साल, असीमित ट्रैफिक](https://bnb.lat/buy/3)

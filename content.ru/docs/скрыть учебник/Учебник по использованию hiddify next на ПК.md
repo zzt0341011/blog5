@@ -17,6 +17,7 @@
 
 
 ## Импортировать бесплатные узлы
+## [VPN-узлы в восьми странах, годовая плата 5USDT](https://pay.v2box.pro)
 
 - После открытия программы，Первая копия[免费hiddify节点](https://hiddify.me/docs/shortcodes/hiddify-next-free-node-sharing/)
 
