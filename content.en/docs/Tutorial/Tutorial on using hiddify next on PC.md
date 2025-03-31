@@ -4,17 +4,17 @@
 
 [Official download address](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-Windows-Setup-x64.exe)
 
-[Network disk download address1](https://u.pcloud.link/publink/show?code=XZ54jU0ZOMDLHoIFtN0tTXbBP05OhLhJYJhk)
+[Network disk download address1](https://pan1.mene.lol/s/jOAia)
 
-[Network disk download address2](https://drive.filen.io/d/be62920f-91a2-4be9-a035-4482faef17a0#P7GMSTDXtW7EtBylyGZuvftyKDtKXn1n)
+
 
 - Download address of Hiddify Next for Mac
 
 [Official download address](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-MacOS.dmg)
 
-[Network disk download address1](https://drive.filen.io/d/41d74bfc-bd94-44ae-b0d8-88c4720441e4#4xRuNMYbcQGecPYzysP59KLQqydot6Ca)
+[Network disk download address1](https://pan1.mene.lol/s/1lLiX)
 
-[Network disk download address2](https://u.pcloud.link/publink/show?code=XZN8jU0Z38ln57SI2Y7askCEUwa8I74JnUUy)
+
 
 ## Import free nodes
 
