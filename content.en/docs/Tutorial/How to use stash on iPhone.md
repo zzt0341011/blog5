@@ -21,7 +21,7 @@ Supports multiple protocols such as Shadowsocks, ShadowsocksR, Vmess, Socks5, VL
 
 ## Step 4. Click the link provided by the service provider and enter the hysteria2 subscription link
 
-- [Free nodes, long-term updates](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+- [Free nodes, long-term updates](https://hiddify.me/docs/Tutorial/hiddify-next-free-node-sharing/)
 
 
 
