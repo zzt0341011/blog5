@@ -23,7 +23,7 @@ type: docs
 
 ## स्थिर VPN नोड प्राप्त करें, 1 साल के लिए केवल 5 डॉलर
 
-1. क्रिप्टोकरेंसी एक्सचेंज डाउनलोड और पंजीकरण करें, जैसे [okx](https://okx.com/join/70251770), [bitget](https://www.bybitglobal.com/invite?ref=WDN3GR)
+1. क्रिप्टोकरेंसी एक्सचेंज डाउनलोड और पंजीकरण करें, जैसे okx, bitget,bybit
 2. क्रिप्टोकरेंसी खरीदें, जैसे: USDT
 3. मुझे USDT में भुगतान करें, नेटवर्क TRC20 चुनें: TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
 4. मुझे ईमेल भेजें, leeulen60@gmail.com, मैं आपको आठ देशों के VPN नोड भेजूँगा, असीमित ट्रैफिक के साथ
@@ -34,7 +34,7 @@ type: docs
 
 ![hiddify-ios-002](https://hiddify.me/img/hiddify-ios-002.png)
 
-- अमेरिकी ID से लॉगिन करें, यदि आपके पास नहीं है [यहाँ से एक खरीदें](https://bnb.lat/buy/2)
+- अमेरिकी ID से लॉगिन करें, यदि आपके पास नहीं है [यहाँ से एक खरीदें](https://pay.v2box.pro)
 
 - हिडिफाई खोजें
 
@@ -92,4 +92,4 @@ type: docs
 - [एंड्रॉयड फोन हिडिफाई नेक्स्ट उपयोग ट्यूटोरियल](https://hiddify.me/hi/docs/%E0%A4%8F%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%A1-%E0%A4%AB%E0%A5%8B%E0%A4%A8-%E0%A4%AA%E0%A4%B0-Hiddify-Next-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82/)
 - [कंप्यूटर हिडिफाई नेक्स्ट उपयोग विधि](https://hiddify.me/hi/docs/%E0%A4%AA%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A4%AA%E0%A4%B0-hiddify-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B2/)
 - [iPhone फोन स्टैश उपयोग विधि](https://hiddify.me/hi/docs/iPhone-%E0%A4%AA%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%B6-%E0%A4%95%E0%A4%BE-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82/)
-- [5 USDT 1 साल, असीमित ट्रैफिक](https://bnb.lat/buy/3)
+- [5 USDT 1 साल, असीमित ट्रैफिक](https://pay.v2box.pro)
