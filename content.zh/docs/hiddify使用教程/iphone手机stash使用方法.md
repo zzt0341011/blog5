@@ -4,7 +4,7 @@
 
 
 ## 第一步、[打开苹果应用商店下载stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)
-## [5USDT1年，无限流量](https://bnb.lat/buy/3)
+## [5USDT1年，无限流量](https://pay.v2box.pro)
 
 ![stash的使用1](https://hiddify.me/img/stash使用1.png)
 

@@ -25,7 +25,7 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 
 ## iphone版使用方法
-## [5USDT1年，无限流量](https://bnb.lat/buy/3)
+## [5USDT1年，无限流量](https://pay.v2box.pro)
 
 - 打开苹果商店，appstore
 

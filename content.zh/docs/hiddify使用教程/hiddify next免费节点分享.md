@@ -32,12 +32,7 @@ vless://ea286109-d20f-415e-849e-4af20ab04b65@15.204.165.210:443?encryption=none&
 
 ```
 
-## 获得稳定的vpn节点，1年只要5美金
 
-1. 下载和注册加密货币交易所，比如[okx](https://okx.com/join/70251770)、[bitget](https://www.bybitglobal.com/invite?ref=WDN3GR)
-2. 购买加密货币，比如:USDT
-3. 向我付款USDT，网络选择trc20：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-5. 发送邮件给我，leeulen60@gmail.com  我会将八个国家的vpn节点发给你，无限流量
 
 - [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 - [电脑hiddify next使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)

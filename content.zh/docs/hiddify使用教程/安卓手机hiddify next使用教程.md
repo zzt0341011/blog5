@@ -7,7 +7,7 @@
 
 
 ## 安卓手机导入hiddify next 节点
-## [5USDT1年，无限流量](https://bnb.lat/buy/3)
+## [5USDT1年，无限流量](https://pay.v2box.pro)
 
 - [点击这里，复制免费节点](https://hiddify.me/docs/shortcodes/hiddify-next-free-node-sharing/)
 
