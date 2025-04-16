@@ -91,5 +91,5 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 - [安卓手机hiddify next使用教程](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 - [电脑hiddify next使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 - [iphone手机stash使用方法](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
-- [5USDT1年，无限流量](https://bnb.lat/buy/3)
+- [5USDT1年，无限流量](https://pay.v2box.pro)
 
