@@ -20,7 +20,13 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 | 3 | ios | stash | [Click to download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
 | 4 | mac | hiddify next | [Click to download](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
-## [Get a stable VPN node for only $5 a year](https://pay.v2box.pro)
+### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
+
+1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
+2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Network:** Arbitrum One
+3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. After I receive your email, I will send you the VPN node details.
 
 
 ## How to use the iPhone version
@@ -87,7 +93,6 @@ Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, a
 - [How to use stash on iPhone](https://hiddify.me/docs/Tutorial/How-to-use-stash-on-iPhone/)
 - [Tutorial on using Hiddify Next on Android phones](https://hiddify.me/docs/Tutorial/Tutorial-on-using-Hiddify-Next-on-Android-phones/)
 - [Tutorial on using hiddify next on PC](https://hiddify.me/docs/Tutorial/Tutorial-on-using-hiddify-next-on-PC/)
-- [$5 per year VPN node](https://pay.v2box.pro)
 
 
 
