@@ -37,8 +37,13 @@ enableGitInfo = true
   weight = 3
 
 [languages.hi]
-  languageName = 'हिन्दी'
+  languageName = 'Hindi'
   contentDir = 'content.hi'
+  weight = 4
+
+[languages.fa]
+  languageName = 'Persian'
+  contentDir = 'content.fa'
   weight = 4
 
 [menu]
