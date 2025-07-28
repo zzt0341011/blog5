@@ -20,15 +20,24 @@ Hiddify Next از چندین پلتفرم از جمله ویندوز، لینو�
 | 3 | iOS | stash | [برای دانلود کلیک کنید](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) | stash |
 | 4 | مک | hiddify next | [برای دانلود کلیک کنید](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
-### نودهای VPN پایدار در 8 کشور – هزینه سالانه: 10 تتر (USDT)
 
-1.  **قیمت:** 10 تتر (USDT) در سال. شامل نودهایی از کشورهای زیر: آمریکا، فرانسه، بریتانیا، آلمان، بلغارستان، سنگاپور، ژاپن و لهستان.
-2.  **آدرس پرداخت:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
-    **شبکه:** Arbitrum One
-3.  از صفحه پرداخت موفقیت‌آمیز اسکرین‌شات بگیرید و آن را به این ایمیل ارسال کنید: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
-4.  پس از دریافت ایمیل شما، جزئیات نود VPN را برایتان ارسال خواهم کرد.
+## ارائه‌دهندگان VPN پیشنهادی
 
-## نحوه استفاده از نسخه آیفون
+| نام ارائه‌دهنده | قیمت         | توضیحات                        |
+|------------------|--------------|-------------------------------|
+| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | ۱۵ یوان       | ۱۳۰ گیگابایت، بدون محدودیت زمانی   |
+| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | ۵۵ یوان       | ۶۰۰ گیگابایت، بدون محدودیت زمانی   |
+| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | ۲۰ یوان / ۶ ماه | ۳۶۰ گیگابایت                    |
+| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | ۵۰ یوان / سال  | ۳۰ گیگابایت در ماه              |
+| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | ۹۸ یوان / سال  | ۳۰ گیگابایت در ماه              |
+| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | ۵۰۰ یوان       | ۵۷۰۰ گیگابایت در سال            |
+| [Net Express](https://wjkc66.vip?c=REZUOC)                      | ۷ یوان         | بدون محدودیت زمانی               |
+| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | ۳۶ یوان        | بدون محدودیت زمانی               |
+| [Direct Link](https://bnb.lat/buy/3)                            | ۳۷ یوان / سال  | ترافیک نامحدود                  |
+
+### leeulen60@gmail.com
+ 
+
 
   - اپل استور (Apple Store)، اپ استور (Appstore) را باز کنید
 

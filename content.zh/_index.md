@@ -87,11 +87,21 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 ![v2box介绍](https://v2box.pro/img/v2box-en00005.jpg)
 
-### 八国稳定节点 年费10usdt
-1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
-2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
-3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
-4. 收到邮件以后，我把vpn节点发送给你
+## 机场推荐
+
+| 机场名称 | 价格 | 备注     |
+|------|----------|--------------|
+| [魔戒](https://www.mojie.me/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时   |
+| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元半年     | 360G       |
+| [穿山甲](https://af001.affcsj.com/#/register?code=kfW7nuyP)    | 50元一年     | 每月30G   |
+| [闪电猫](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 98元一年     | 每月30G       |
+| [土拔鼠](https://tuboshu.io/auth/register?code=6ulsZW)    | 500元     | 5700G每年       |
+| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 不限时间       |
+| [帕克云](https://jump.923ka.com/#login?code=Ax6eLJs9)    | 36元     | 不限时间       |
+| [直连](https://bnb.lat/buy/3)    | 37元一年     | 不限流量       |
+
+### leeulen60@gmail.com
 - [如何使用USDT进行付款？](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
 - [hiddify next免费节点分享](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)

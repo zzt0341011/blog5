@@ -21,12 +21,21 @@ type: docs
 | 3 | आईओएस | स्टैश | [डाउनलोड करने के लिए क्लिक करें](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) | स्टैश |
 | 4 | मैक | हिडिफाई नेक्स्ट | [डाउनलोड करने के लिए क्लिक करें](https://pan1.mene.lol/s/1lLiX) | हिडिफाई |
 
-## स्थिर VPN नोड प्राप्त करें, 1 साल के लिए केवल 5 डॉलर
+## अनुशंसित VPN सेवाएँ
 
-1. क्रिप्टोकरेंसी एक्सचेंज डाउनलोड और पंजीकरण करें, जैसे okx, bitget,bybit
-2. क्रिप्टोकरेंसी खरीदें, जैसे: USDT
-3. मुझे USDT में भुगतान करें, नेटवर्क TRC20 चुनें: TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-4. मुझे ईमेल भेजें, leeulen60@gmail.com, मैं आपको आठ देशों के VPN नोड भेजूँगा, असीमित ट्रैफिक के साथ
+| सेवा का नाम | मूल्य         | टिप्पणी                          |
+|-------------|---------------|-----------------------------------|
+| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | ¥15            | 130GB, कोई समय सीमा नहीं           |
+| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | ¥55            | 600GB, कोई समय सीमा नहीं           |
+| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | ¥20 / 6 महीने  | 360GB                            |
+| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | ¥50 / वर्ष     | प्रति माह 30GB                    |
+| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | ¥98 / वर्ष     | प्रति माह 30GB                    |
+| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | ¥500           | प्रति वर्ष 5700GB                 |
+| [Net Express](https://wjkc66.vip?c=REZUOC)                      | ¥7             | कोई समय सीमा नहीं                 |
+| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | ¥36            | कोई समय सीमा नहीं                 |
+| [Direct Link](https://bnb.lat/buy/3)                            | ¥37 / वर्ष     | असीमित डेटा                      |
+
+### leeulen60@gmail.com
 
 ## iPhone संस्करण उपयोग विधि
 
