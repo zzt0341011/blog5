@@ -21,21 +21,25 @@ type: docs
 | 3 | आईओएस | स्टैश | [डाउनलोड करने के लिए क्लिक करें](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) | स्टैश |
 | 4 | मैक | हिडिफाई नेक्स्ट | [डाउनलोड करने के लिए क्लिक करें](https://pan1.mene.lol/s/1lLiX) | हिडिफाई |
 
-## अनुशंसित VPN सेवाएँ
 
-| सेवा का नाम | मूल्य         | टिप्पणी                          |
-|-------------|---------------|-----------------------------------|
-| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | ¥15            | 130GB, कोई समय सीमा नहीं           |
-| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | ¥55            | 600GB, कोई समय सीमा नहीं           |
-| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | ¥20 / 6 महीने  | 360GB                            |
-| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | ¥50 / वर्ष     | प्रति माह 30GB                    |
-| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | ¥98 / वर्ष     | प्रति माह 30GB                    |
-| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | ¥500           | प्रति वर्ष 5700GB                 |
-| [Net Express](https://wjkc66.vip?c=REZUOC)                      | ¥7             | कोई समय सीमा नहीं                 |
-| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | ¥36            | कोई समय सीमा नहीं                 |
-| [Direct Link](https://bnb.lat/buy/3)                            | ¥37 / वर्ष     | असीमित डेटा                      |
+## अनुशंसित प्रॉक्सी प्रदाता
 
-### leeulen60@gmail.com
+| प्रदाता का नाम                                                          | मूल्य   | टिप्पणी                        |
+| ----------------------------------------------------------------------- | ------- | ------------------------------ |
+| [द लॉर्ड ऑफ द रिंग्स](https://www.mojie.me/#/register?code=BpCuERz0)    | 2 USDT  | 130 GB, बिना किसी समय सीमा के  |
+| [नुंगफू स्प्रिंग](https://www.nfsq.us/#/register?code=i1fXTMYk)         | 2 USDT  | 200 GB, बिना किसी समय सीमा के  |
+| [छोटा बादल](https://web1.bby011.com/#/register?code=8xTTMr2f)           | 8 USDT  | 600 GB, बिना किसी समय सीमा के  |
+| [मिनरल वाटर](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1 USDT  | 80 GB, बिना किसी समय सीमा के   |
+| [नया गूगल](https://xingoogle0.cc/auth/register?code=in46IT)             | 3 USDT  | 6 महीने के लिए 360 GB          |
+| [बिजली बिल्ली](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)  | 8 USDT  | 1 वर्ष के लिए 360 GB           |
+| [जमीन खोदने वाला चूहा](https://tuboshu.io/auth/register?code=6ulsZW)    | 70 USDT | 1 वर्ष में 5700 GB             |
+| [इंटरनेट एक्सप्रेस](https://wjkc66.vip?c=REZUOC)                        | 1 USDT  | 20 GB, बिना किसी समय सीमा के   |
+| [कूल](https://6.66jc.top/#/login?code=sT9kLfc6)                         | 2 USDT  | 200 GB, बिना किसी समय सीमा के  |
+| [फाइव माओ](https://www.freebb.me/#/register?code=HNjWYnFT)              | 3 USDT  | 1000 GB, बिना किसी समय सीमा के |
+| [सीधा कनेक्शन](https://bnb.lat/buy/3)                                   | 5 USDT  | 1 वर्ष के लिए अनलिमिटेड        |
+
+* संपर्क करें: [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+
 
 ## iPhone संस्करण उपयोग विधि
 

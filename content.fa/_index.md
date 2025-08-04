@@ -21,21 +21,25 @@ Hiddify Next از چندین پلتفرم از جمله ویندوز، لینو�
 | 4 | مک | hiddify next | [برای دانلود کلیک کنید](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
 
-## ارائه‌دهندگان VPN پیشنهادی
 
-| نام ارائه‌دهنده | قیمت         | توضیحات                        |
-|------------------|--------------|-------------------------------|
-| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | ۱۵ یوان       | ۱۳۰ گیگابایت، بدون محدودیت زمانی   |
-| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | ۵۵ یوان       | ۶۰۰ گیگابایت، بدون محدودیت زمانی   |
-| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | ۲۰ یوان / ۶ ماه | ۳۶۰ گیگابایت                    |
-| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | ۵۰ یوان / سال  | ۳۰ گیگابایت در ماه              |
-| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | ۹۸ یوان / سال  | ۳۰ گیگابایت در ماه              |
-| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | ۵۰۰ یوان       | ۵۷۰۰ گیگابایت در سال            |
-| [Net Express](https://wjkc66.vip?c=REZUOC)                      | ۷ یوان         | بدون محدودیت زمانی               |
-| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | ۳۶ یوان        | بدون محدودیت زمانی               |
-| [Direct Link](https://bnb.lat/buy/3)                            | ۳۷ یوان / سال  | ترافیک نامحدود                  |
+## ارائه‌دهندگان پروکسی پیشنهادی
 
-### leeulen60@gmail.com
+| نام ارائه‌دهنده                                                         | قیمت    | توضیحات                           |
+| ----------------------------------------------------------------------- | ------- | --------------------------------- |
+| [ارباب حلقه‌ها](https://www.mojie.me/#/register?code=BpCuERz0)          | ۲ USDT  | ۱۳۰ گیگابایت، بدون محدودیت زمانی  |
+| [نونگفو اسپرینگ](https://www.nfsq.us/#/register?code=i1fXTMYk)          | ۲ USDT  | ۲۰۰ گیگابایت، بدون محدودیت زمانی  |
+| [ابر کوچولو](https://web1.bby011.com/#/register?code=8xTTMr2f)          | ۸ USDT  | ۶۰۰ گیگابایت، بدون محدودیت زمانی  |
+| [آب معدنی](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c)   | ۱ USDT  | ۸۰ گیگابایت، بدون محدودیت زمانی   |
+| [گوگل جدید](https://xingoogle0.cc/auth/register?code=in46IT)            | ۳ USDT  | ۳۶۰ گیگابایت برای ۶ ماه           |
+| [گربه صاعقه‌ای](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | ۸ USDT  | ۳۶۰ گیگابایت برای ۱ سال           |
+| [موش خاکی](https://tuboshu.io/auth/register?code=6ulsZW)                | ۷۰ USDT | ۵۷۰۰ گیگابایت در سال              |
+| [اکسپرس اینترنت](https://wjkc66.vip?c=REZUOC)                           | ۱ USDT  | ۲۰ گیگابایت، بدون محدودیت زمانی   |
+| [باحال](https://6.66jc.top/#/login?code=sT9kLfc6)                       | ۲ USDT  | ۲۰۰ گیگابایت، بدون محدودیت زمانی  |
+| [پنج مائو](https://www.freebb.me/#/register?code=HNjWYnFT)              | ۳ USDT  | ۱۰۰۰ گیگابایت، بدون محدودیت زمانی |
+| [اتصال مستقیم](https://bnb.lat/buy/3)                                   | ۵ USDT  | نامحدود برای ۱ سال                |
+
+* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+
  
 
 
