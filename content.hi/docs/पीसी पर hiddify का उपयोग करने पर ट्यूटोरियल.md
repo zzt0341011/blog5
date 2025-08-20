@@ -30,19 +30,18 @@
 
 ## अनुशंसित प्रॉक्सी प्रदाता
 
-| प्रदाता का नाम                                                          | मूल्य   | टिप्पणी                        |
-| ----------------------------------------------------------------------- | ------- | ------------------------------ |
-| [द लॉर्ड ऑफ द रिंग्स](https://www.mojie.me/#/register?code=BpCuERz0)    | 2 USDT  | 130 GB, बिना किसी समय सीमा के  |
-| [नुंगफू स्प्रिंग](https://www.nfsq.us/#/register?code=i1fXTMYk)         | 2 USDT  | 200 GB, बिना किसी समय सीमा के  |
-| [छोटा बादल](https://web1.bby011.com/#/register?code=8xTTMr2f)           | 8 USDT  | 600 GB, बिना किसी समय सीमा के  |
-| [मिनरल वाटर](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1 USDT  | 80 GB, बिना किसी समय सीमा के   |
-| [नया गूगल](https://xingoogle0.cc/auth/register?code=in46IT)             | 3 USDT  | 6 महीने के लिए 360 GB          |
-| [बिजली बिल्ली](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)  | 8 USDT  | 1 वर्ष के लिए 360 GB           |
-| [जमीन खोदने वाला चूहा](https://tuboshu.io/auth/register?code=6ulsZW)    | 70 USDT | 1 वर्ष में 5700 GB             |
-| [इंटरनेट एक्सप्रेस](https://wjkc66.vip?c=REZUOC)                        | 1 USDT  | 20 GB, बिना किसी समय सीमा के   |
-| [कूल](https://6.66jc.top/#/login?code=sT9kLfc6)                         | 2 USDT  | 200 GB, बिना किसी समय सीमा के  |
-| [फाइव माओ](https://www.freebb.me/#/register?code=HNjWYnFT)              | 3 USDT  | 1000 GB, बिना किसी समय सीमा के |
-| [सीधा कनेक्शन](https://bnb.lat/buy/3)                                   | 5 USDT  | 1 वर्ष के लिए अनलिमिटेड        |
+| सेवा प्रदाता | कीमत | टिप्पणियाँ |
+|---|---|---|
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200GB बिना समय सीमा |
+| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60GB बिना समय सीमा |
+| [Mojie](https://mojie.ws/#/register?code=BpCuERz0) | 2USDT | 130GB बिना समय सीमा |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200GB बिना समय सीमा |
+| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20GB बिना समय सीमा |
+| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80GB बिना समय सीमा |
+| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500GB बिना समय सीमा |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600GB बिना समय सीमा |
+| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | 1 वर्ष के लिए असीमित डाटा |
+
 
 * संपर्क करें: [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 

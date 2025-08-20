@@ -38,19 +38,19 @@
 
 ## ارائه‌دهندگان پروکسی پیشنهادی
 
-| نام ارائه‌دهنده                                                         | قیمت    | توضیحات                           |
-| ----------------------------------------------------------------------- | ------- | --------------------------------- |
-| [ارباب حلقه‌ها](https://www.mojie.me/#/register?code=BpCuERz0)          | ۲ USDT  | ۱۳۰ گیگابایت، بدون محدودیت زمانی  |
-| [نونگفو اسپرینگ](https://www.nfsq.us/#/register?code=i1fXTMYk)          | ۲ USDT  | ۲۰۰ گیگابایت، بدون محدودیت زمانی  |
-| [ابر کوچولو](https://web1.bby011.com/#/register?code=8xTTMr2f)          | ۸ USDT  | ۶۰۰ گیگابایت، بدون محدودیت زمانی  |
-| [آب معدنی](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c)   | ۱ USDT  | ۸۰ گیگابایت، بدون محدودیت زمانی   |
-| [گوگل جدید](https://xingoogle0.cc/auth/register?code=in46IT)            | ۳ USDT  | ۳۶۰ گیگابایت برای ۶ ماه           |
-| [گربه صاعقه‌ای](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | ۸ USDT  | ۳۶۰ گیگابایت برای ۱ سال           |
-| [موش خاکی](https://tuboshu.io/auth/register?code=6ulsZW)                | ۷۰ USDT | ۵۷۰۰ گیگابایت در سال              |
-| [اکسپرس اینترنت](https://wjkc66.vip?c=REZUOC)                           | ۱ USDT  | ۲۰ گیگابایت، بدون محدودیت زمانی   |
-| [باحال](https://6.66jc.top/#/login?code=sT9kLfc6)                       | ۲ USDT  | ۲۰۰ گیگابایت، بدون محدودیت زمانی  |
-| [پنج مائو](https://www.freebb.me/#/register?code=HNjWYnFT)              | ۳ USDT  | ۱۰۰۰ گیگابایت، بدون محدودیت زمانی |
-| [اتصال مستقیم](https://bnb.lat/buy/3)                                   | ۵ USDT  | نامحدود برای ۱ سال                |
+| ارائه‌دهنده خدمات | قیمت | توضیحات |
+|---|---|---|
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200 گیگابایت بدون محدودیت زمانی |
+| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60 گیگابایت بدون محدودیت زمانی |
+| [Mojie](https://mojie.ws/#/register?code=BpCuERz0) | 2USDT | 130 گیگابایت بدون محدودیت زمانی |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200 گیگابایت بدون محدودیت زمانی |
+| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20 گیگابایت بدون محدودیت زمانی |
+| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80 گیگابایت بدون محدودیت زمانی |
+| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500 گیگابایت بدون محدودیت زمانی |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600 گیگابایت بدون محدودیت زمانی |
+| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | اینترنت نامحدود به مدت ۱ سال |
+
+
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
