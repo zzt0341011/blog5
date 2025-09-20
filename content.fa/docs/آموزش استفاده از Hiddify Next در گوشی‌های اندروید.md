@@ -21,19 +21,23 @@
 
 
 
-## ارائه‌دهندگان پروکسی پیشنهادی
 
-| ارائه‌دهنده خدمات | قیمت | توضیحات |
-|---|---|---|
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200 گیگابایت بدون محدودیت زمانی |
-| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60 گیگابایت بدون محدودیت زمانی |
-| [Mojie](https://mojie.ws/#/register?code=BpCuERz0) | 2USDT | 130 گیگابایت بدون محدودیت زمانی |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200 گیگابایت بدون محدودیت زمانی |
-| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20 گیگابایت بدون محدودیت زمانی |
-| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80 گیگابایت بدون محدودیت زمانی |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500 گیگابایت بدون محدودیت زمانی |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600 گیگابایت بدون محدودیت زمانی |
-| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | اینترنت نامحدود به مدت ۱ سال |
+
+* ارائه‌دهندگان زیر بر اساس حجم مصرفی هزینه دریافت می‌کنند و در وب‌سایت آن‌ها آموزش نصب و استفاده موجود است.
+* پس از خرید حجم، هیچ محدودیت زمانی وجود ندارد — می‌توانید تا زمان اتمام حجم از آن استفاده کنید.
+
+| نام                                                                           | قیمت     | حجم  | تعداد نودها |
+| :---------------------------------------------------------------------------- | :------- | :--- | :---------- |
+| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | ۱ یوان   | 2G   | ۴۸          |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | ۴.۵ یوان | 10G  | ۴۲          |
+| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | ۷ یوان   | 20G  | ۵۴          |
+| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | ۱۲ یوان  | 100G | ۴۰          |
+| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | ۱۳ یوان  | 200G | ۴۱          |
+| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | ۳۰ یوان  | 100G | ۸۰          |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | ۵۵ یوان  | 600G | ۶۴          |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | ۴۰ یوان  | 100G | ۷۰          |
+| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | ۶۸ یوان  | 512G | ۴۶          |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | ۹۸ یوان  | 280G | ۱۴۰         |
 
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)

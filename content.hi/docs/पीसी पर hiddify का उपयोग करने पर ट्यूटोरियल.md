@@ -28,19 +28,23 @@
 ![hiddifyme001](https://hiddify.me/img/hiddifyme003.png)
 
 
-## अनुशंसित प्रॉक्सी प्रदाता
+## अनुशंसित सेवाएँ
 
-| सेवा प्रदाता | कीमत | टिप्पणियाँ |
-|---|---|---|
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200GB बिना समय सीमा |
-| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60GB बिना समय सीमा |
-| [Mojie](https://mojie.ws/#/register?code=BpCuERz0) | 2USDT | 130GB बिना समय सीमा |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200GB बिना समय सीमा |
-| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20GB बिना समय सीमा |
-| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80GB बिना समय सीमा |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500GB बिना समय सीमा |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600GB बिना समय सीमा |
-| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | 1 वर्ष के लिए असीमित डाटा |
+* निम्नलिखित प्रदाता डेटा उपयोग के आधार पर शुल्क लेते हैं, और उनकी वेबसाइटों पर इंस्टॉलेशन व उपयोग की ट्यूटोरियल उपलब्ध हैं।
+* डेटा खरीदने के बाद कोई समय सीमा नहीं होती — आप तब तक उपयोग कर सकते हैं जब तक डेटा समाप्त न हो जाए।
+
+| नाम                                                                           | मूल्य    | डेटा | नोड्स की संख्या |
+| :---------------------------------------------------------------------------- | :------- | :--- | :-------------- |
+| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 युआन   | 2G   | 48              |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 युआन | 10G  | 42              |
+| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 युआन   | 20G  | 54              |
+| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 युआन  | 100G | 40              |
+| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 युआन  | 200G | 41              |
+| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 युआन  | 100G | 80              |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 युआन  | 600G | 64              |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 युआन  | 100G | 70              |
+| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 युआन  | 512G | 46              |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 युआन  | 280G | 140             |
 
 
 * संपर्क करें: [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
