@@ -46,26 +46,30 @@
 
 
 
-## ارائه‌دهندگان پروکسی پیشنهادی
 
 
 
 
-* ارائه‌دهندگان زیر بر اساس حجم مصرفی هزینه دریافت می‌کنند و در وب‌سایت آن‌ها آموزش نصب و استفاده موجود است.
-* پس از خرید حجم، هیچ محدودیت زمانی وجود ندارد — می‌توانید تا زمان اتمام حجم از آن استفاده کنید.
 
-| نام                                                                           | قیمت     | حجم  | تعداد نودها |
-| :---------------------------------------------------------------------------- | :------- | :--- | :---------- |
-| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | ۱ یوان   | 2G   | ۴۸          |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | ۴.۵ یوان | 10G  | ۴۲          |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | ۷ یوان   | 20G  | ۵۴          |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | ۱۲ یوان  | 100G | ۴۰          |
-| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | ۱۳ یوان  | 200G | ۴۱          |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | ۳۰ یوان  | 100G | ۸۰          |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | ۵۵ یوان  | 600G | ۶۴          |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | ۴۰ یوان  | 100G | ۷۰          |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | ۶۸ یوان  | 512G | ۴۶          |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | ۹۸ یوان  | 280G | ۱۴۰         |
+.
+## سرویس‌های پیشنهادی VPN
+
+* سرویس‌های زیر بر اساس میزان مصرف داده هزینه دریافت می‌کنند.
+* در هر وب‌سایت، آموزش نصب و استفاده از نرم‌افزار موجود است.
+* پس از خرید حجم داده، محدودیت زمانی وجود ندارد — طرح تا زمانی که داده تمام شود معتبر است.
+
+| نام                                                               | قیمت | حجم داده     | تعداد سرورها |
+| :---------------------------------------------------------------- | :--- | :----------- | :----------- |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)      | ¥15  | 130 گیگابایت | 48           |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)     | ¥15  | 200 گیگابایت | 30           |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)             | ¥4.5 | 10 گیگابایت  | 42           |
+| [Internet Express](https://快车.com?c=REZUOC)                       | ¥7   | 20 گیگابایت  | 50           |
+| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | ¥12  | 200 گیگابایت | 43           |
+| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6)                 | ¥13  | 200 گیگابایت | 40           |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)    | ¥55  | 600 گیگابایت | 61           |
+| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)           | ¥50  | 500 گیگابایت | 90           |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)         | ¥98  | 280 گیگابایت | 140          |
+
 
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
