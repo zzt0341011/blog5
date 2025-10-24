@@ -12,22 +12,23 @@
 
 * नोड लिंक: [https://hiddify.me/jiedian.txt](https://hiddify.me/jiedian.txt)
 
-## अनुशंसित सेवाएँ
+## अनुशंसित VPN सेवाएँ
 
-* निम्नलिखित प्रदाता डेटा उपयोग के आधार पर शुल्क लेते हैं, और उनकी वेबसाइटों पर इंस्टॉलेशन व उपयोग की ट्यूटोरियल उपलब्ध हैं।
-* डेटा खरीदने के बाद कोई समय सीमा नहीं होती — आप तब तक उपयोग कर सकते हैं जब तक डेटा समाप्त न हो जाए।
+* निम्नलिखित VPN सेवाएँ डेटा उपयोग के आधार पर शुल्क लेती हैं।
+* प्रत्येक वेबसाइट पर सॉफ़्टवेयर की स्थापना और उपयोग के लिए निर्देश उपलब्ध हैं।
+* डेटा खरीदने के बाद कोई समय सीमा नहीं है — योजना तब तक मान्य रहती है जब तक डेटा समाप्त नहीं हो जाता।
 
-| नाम                                                                           | मूल्य    | डेटा | नोड्स की संख्या |
-| :---------------------------------------------------------------------------- | :------- | :--- | :-------------- |
-| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 युआन   | 2G   | 48              |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 युआन | 10G  | 42              |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 युआन   | 20G  | 54              |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 युआन  | 100G | 40              |
-| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 युआन  | 200G | 41              |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 युआन  | 100G | 80              |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 युआन  | 600G | 64              |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 युआन  | 100G | 70              |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 युआन  | 512G | 46              |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 युआन  | 280G | 140             |
+| नाम                                                               | मूल्य | डेटा   | नोड्स की संख्या |
+| :---------------------------------------------------------------- | :---- | :----- | :-------------- |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)      | ¥15   | 130 GB | 48              |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)     | ¥15   | 200 GB | 30              |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)             | ¥4.5  | 10 GB  | 42              |
+| [Internet Express](https://快车.com?c=REZUOC)                       | ¥7    | 20 GB  | 50              |
+| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | ¥12   | 200 GB | 43              |
+| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6)                 | ¥13   | 200 GB | 40              |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)    | ¥55   | 600 GB | 61              |
+| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)           | ¥50   | 500 GB | 90              |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)         | ¥98   | 280 GB | 140             |
+
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)

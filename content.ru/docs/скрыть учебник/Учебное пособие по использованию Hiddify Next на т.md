@@ -34,23 +34,24 @@
 
 ![hiddifyme001](https://hiddify.me/img/anzhuohiddify002.png)
 
-## Рекомендованные сервисы
+## Рекомендованные VPN-сервисы
 
-* Следующие провайдеры взимают плату в зависимости от объёма трафика, на их сайтах есть инструкции по установке и использованию.
-* После покупки трафика нет ограничения по времени — можно использовать, пока не закончится трафик.
+* Следующие VPN-сервисы взимают плату в зависимости от объема трафика.
+* На каждом сайте есть инструкции по установке и использованию программ.
+* После покупки трафика срок действия не ограничен — подписка действует, пока не израсходуется весь объем данных.
 
-| Название                                                                      | Цена     | Трафик | Кол-во узлов |
-| :---------------------------------------------------------------------------- | :------- | :----- | :----------- |
-| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 юань   | 2G     | 48           |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 юаня | 10G    | 42           |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 юаней  | 20G    | 54           |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 юаней | 100G   | 40           |
-| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 юаней | 200G   | 41           |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 юаней | 100G   | 80           |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 юаней | 600G   | 64           |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 юаней | 100G   | 70           |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 юаней | 512G   | 46           |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 юаней | 280G   | 140          |
+| Название                                                          | Цена     | Трафик | Количество узлов |
+| :---------------------------------------------------------------- | :------- | :----- | :--------------- |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)      | 15 юаней | 130 ГБ | 48               |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)     | 15 юаней | 200 ГБ | 30               |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)             | 4.5 юаня | 10 ГБ  | 42               |
+| [Internet Express](https://快车.com?c=REZUOC)                       | 7 юаней  | 20 ГБ  | 50               |
+| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12 юаней | 200 ГБ | 43               |
+| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6)                 | 13 юаней | 200 ГБ | 40               |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55 юаней | 600 ГБ | 61               |
+| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)           | 50 юаней | 500 ГБ | 90               |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)         | 98 юаней | 280 ГБ | 140              |
+
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 ### Стабильные VPN-узлы из восьми стран – годовая подписка 10 USDT
