@@ -1,4 +1,4 @@
-## 免费hiddify next节点，2025年9月18日更新
+## 免费hiddify next节点，2025年11月20日更新
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -8,7 +8,11 @@
 - 如果需要稳定的节点，请购买机场订阅
 
 
-- 节点连接：https://hiddify.me/jiedian.txt
+- 节点列表：
+
+```
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1RTVcdTY3MkMgMjgiLA0KICAiYWRkIjogImhhYS5kYXNodWFpLmN5b3UiLA0KICAicG9ydCI6ICI0NTA1NiIsDQogICJpZCI6ICI5NTZjYTliMi0xNDE2LTQ3ZTctYjNhOC01NWI5MmQ0OTkyNzMiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogInRjcCIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJoYWEuZGFzaHVhaS5jeW91IiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+```
 
 ## 机场推荐
 
