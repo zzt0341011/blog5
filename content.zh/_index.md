@@ -26,39 +26,55 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 * 以下机场按照流量付费，网站里有软件的使用和安装教程
 * 购买流量以后，不限制时间，流量用完为止
+* 如果网站无法访问，则说明已经被墙，更换其他网站即可
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
+| [极速机场](https://jsjc.cfd/#/register?code=w7rsHzIL) | 8元 | 200G | 35个 |
+| [北美机场](https://www.northamericanairport-official-mirror.hair/#/register?code=j2rr2X4T) | 10元 | 1000G | 35个 |
+| [一元中转](https://yyzz.ink/#/register?code=mqini9Q0) | 12元 | 1年 | 40个 |
+| [996云](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12元 | 1年 | 42个 |
+| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
+| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6) | 14元 | 200G | 41个 |
 | [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
-| [网际快车](https://快车.com?c=REZUOC) | 7元 | 20G | 50个 |
-| [顶级机场](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12元 | 200G | 43个 |
-| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6) | 13元 | 200G | 40个 |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 61个 |
-| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15元 | 100G | 42个 |
+| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元   | 200G |32个|
+| [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
+| [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
+| [kitty](https://kitty.su/#/register?code=FodKng1b) | 24元 | 1年 | 42个 |
+| [渔云机场](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38元 | 300G | 32个 |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40元 | 100G | 70个 |
+| [超实惠](https://cshjc.shop/register?code=GadIbTHc) | 51元 | 666G | 40个 |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
+| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
 | [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
+| [墨菲云](https://portal.mofeiyun.com/#/register?code=ugmD3VWT) | 0.5元 | 100G | 33个 |
 
 - leeulen60@gmail.com
 
 
 
-## iphone版使用方法
+## iphone版hiddify使用方法
 
+## 1、购买临时美国id
+- 大陆的苹果id不能下载hiddify，所以需要一个美国苹果id
+
+- 购买网址：https://idappstore.net/pg/207.html
+- 价格：1.97元
+
+![hiddify-shadowrocket001.jpg](https://hiddify.me/img/hiddify-shadowrocket001.jpg)
+
+- 使用购买的苹果id，登录appstore
+
+![hiddify-shadowrocket002.jpg](https://hiddify.me/img/hiddify-shadowrocket002.jpg)
 
 - 打开苹果商店，appstore
-
-![hiddify-ios-002](https://hiddify.me/img/hiddify-ios-002.png)
-
-- 登录美国id，如果没有[请点击这里购买一个](https://pay.v2box.pro)
-
 - 搜索hiddify
+- 这个软件是免费的，点击小云朵，进行下载安装
 
 ![hiddify-ios-003](https://hiddify.me/img/hiddify-ios-003.png)
 
-- 这个软件是免费的，点击小云朵，进行下载安装
 
-![hiddify-ios-004](https://hiddify.me/img/hiddify-ios-004.png)
 
 - 安装完以后，打开hiddify
 
@@ -74,37 +90,35 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 ![hiddify-ios-007](https://hiddify.me/img/hiddify-ios-007.png)
 
-- 点击开始，来到hiddify的主界面
 
 
-![hiddify-ios-008](https://hiddify.me/img/hiddify-ios-008.png)
+## 2、购买节点
+
+- 以农夫山泉机场为例，点击打开农夫山泉机场，进行注册
+
+![hiddify-shadowrocket003.jpg](https://hiddify.me/img/hiddify-shadowrocket003.jpg)
+
+- 点击购买节点，找到下图套餐，15元200G不限时间
+
+![hiddify-shadowrocket004.jpg](https://hiddify.me/img/hiddify-shadowrocket004.jpg)
+
+- 付款成功以后，点击仪表盘，一键订阅，复制链接
+
+![hiddify-shadowrocket005.jpg](https://hiddify.me/img/hiddify-shadowrocket005.jpg)
 
 - 点击配置文件，添加节点
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-009.png)
 
 - 点击软件界面的加号，添加节点
-- 这里支持机场订阅连接，老牌机场推荐：[魔戒](https://www.mojie.me/#/register?code=BpCuERz0)、[宝贝云](https://bby011.com/#/register?code=8xTTMr2f)等
+
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
 
-- 添加订阅连接成功
-- 测试节点，可扫码导入
 
-![hiddify vpn node](https://hiddify.me/img/hiddify1-en00005.jpg)
-
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0092.png)
 
 - 点击主页，再点击连接，即可使用网络
 
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0093.png)
-
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0093.png)
-
-- 如果觉得机场不安全，也可以使用独享的节点
-- 点击加号，扫码导入
-
-![v2box介绍](https://v2box.pro/img/v2box-en00005.jpg)
 
 
 - [如何使用USDT进行付款？](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)

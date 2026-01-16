@@ -1,151 +1,119 @@
 ---
-title: Hiddify Next cross-platform proxy tool
+title: Hiddify Next Cross-Platform Proxy Tool
 type: docs
 ---
-## Hiddify Next Introduction
+## Introduction to Hiddify Next
 
+[Hiddify Next](https://hiddify.com/) is a network proxy application designed to provide users with a more secure, faster, and more stable internet connection, especially for accessing the internet in restricted environments. Its functionality is similar to [Shadowrocket](https://shadowrokcet.ink/zh), [v2rayNG](https://getfreevpn.info/zh), [v2box](https://v2box.pro/zh), and [flclash](https://flclash.xyz/zh).  
 
-[Hiddify Next](https://hiddify.com/) is a network proxy software that aims to provide users with a safer, faster and more stable network connection, especially for accessing the Internet in a restricted environment. Functionally similar to [Shadowrocket](https://shadowrocket.ink), [V2RayNG](https://getfreevpn.info), [V2Box](https://v2box.pro), and [Flclash](https://flclash.xyz).Hiddify Next can intelligently divert traffic according to the target website and network content, helping users automatically select the best connection method to improve network access speed and reduce latency. The software focuses on providing high-performance network proxy services, supports a variety of optimization methods, ensures the stability of proxy connections, and is suitable for various network environments. Hiddify Next supports the [V2Ray](https://www.v2ray.com/en/) protocol and can handle a variety of network connection types, including WebSocket, HTTP/2, gRPC, QUIC, etc., providing flexible and powerful proxy services. It also supports [Shadowsocks](https://shadowsocks.org/), Trojan, OpenVPN, WireGuard, [hysteria2](https://v2.hysteria.network/), vless, vmess and other protocols. Hiddify Next is a full-featured network proxy software suitable for users with high demands for security, privacy and network access speed. In areas with strict network censorship, Hiddify Next can help users bypass firewalls and access restricted content. Through intelligent traffic diversion and efficient protocol selection, Hiddify Next can also help users speed up access to international networks in slow or unstable network environments.
+Hiddify Next can intelligently route traffic based on target websites and network content, helping users automatically choose the optimal connection method to improve browsing speed and reduce latency. The software focuses on delivering high-performance proxy services and supports multiple optimization techniques to ensure stable proxy connections across various network environments.  
 
-## What platforms does hiddify next support?
+Hiddify Next supports the V2Ray protocol and can handle multiple network connection types, including WebSocket, HTTP/2, gRPC, QUIC, and more, providing flexible and powerful proxy services. It also supports protocols such as **Shadowsocks, Trojan, OpenVPN, WireGuard, Hysteria2, [VLESS](https://vless.app/zh), and VMess**.  
 
-Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, and is suitable for users under different operating systems.
+Hiddify Next is a comprehensive proxy solution suitable for users with high demands for security, privacy, and network speed. In regions with strict internet censorship, Hiddify Next helps users bypass firewalls and access restricted content. Through intelligent routing and efficient protocol selection, it can also accelerate access to international networks in slow or unstable network conditions.
 
-## Hiddify Next Download Address
+![hiddify-ios-001](https://hiddify.me/img/hiddify-ios-001.png)
 
-| No. | platform | software | Download | Kernel |
+## Which Platforms Does Hiddify Next Support?
+
+Hiddify Next supports multiple platforms, including **Windows, Linux, and macOS**, making it suitable for users on different operating systems.
+
+## Hiddify Next Download Links
+
+| No. | Platform | App Name | Download Link | Core |
 |---|---|---|---|---|
-| 1 | Android | hiddify next | [Click to download](https://pan1.mene.lol/s/M3of6) | hiddify |
-| 2 | windows | hiddify next | [Click to download](https://pan1.mene.lol/s/jOAia) | hiddify |
-| 3 | ios | stash | [Click to download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
-| 4 | mac | hiddify next | [Click to download](https://pan1.mene.lol/s/1lLiX) | hiddify |
+| 1 | Android | Hiddify Next | [Download](https://pan1.mene.lol/s/M3of6) | hiddify |
+| 2 | Windows | Hiddify Next | [Download](https://pan1.mene.lol/s/jOAia) | hiddify |
+| 3 | iOS | Stash | [Download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) | stash |
+| 4 | macOS | Hiddify Next | [Download](https://pan1.mene.lol/s/1lLiX) | hiddify |
 
-## Recommended VPN Providers
+## Airport Recommendations
 
-* The following VPN services charge based on data usage.
-* Each website provides software installation and usage tutorials.
-* Once you purchase data, there is no time limit — your plan lasts until the data is used up.
+* The following airports charge based on traffic usage and provide software usage and installation tutorials.
+* After purchasing traffic, there is **no time limit** — it remains valid until the traffic is used up.
+* If a website cannot be accessed, it means it has been blocked; simply switch to another website.
 
-| Name                                                              | Price | Data   | Number of Nodes |
-| :---------------------------------------------------------------- | :---- | :----- | :-------------- |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)      | ¥15   | 130 GB | 48              |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)     | ¥15   | 200 GB | 30              |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)             | ¥4.5  | 10 GB  | 42              |
-| [Internet Express](https://快车.com?c=REZUOC)                       | ¥7    | 20 GB  | 50              |
-| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | ¥12   | 200 GB | 43              |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6)                 | ¥13   | 200 GB | 40              |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)    | ¥55   | 600 GB | 61              |
-| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)           | ¥50   | 500 GB | 90              |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)         | ¥98   | 280 GB | 140             |
+| Name | Price | Traffic | Nodes |
+| :--- | :--- | :--- | :--- |
+| [Speed Airport](https://jsjc.cfd/#/register?code=w7rsHzIL) | 8 CNY | 200G | 35 |
+| [North America Airport](https://www.northamericanairport-official-mirror.hair/#/register?code=j2rr2X4T) | 10 CNY | 1000G | 35 |
+| [One Yuan Transit](https://yyzz.ink/#/register?code=mqini9Q0) | 12 CNY | 1 Year | 40 |
+| [996 Cloud](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12 CNY | 1 Year | 42 |
+| [One Fen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 40 |
+| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | 14 CNY | 200G | 41 |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15 CNY | 130G | 48 |
+| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15 CNY | 200G | 32 |
+| [Net Express](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
+| [Loss-Making Airport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
+| [Kitty](https://kitty.su/#/register?code=FodKng1b) | 24 CNY | 1 Year | 42 |
+| [Yuyun Airport](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38 CNY | 300G | 32 |
+| [Ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40 CNY | 100G | 70 |
+| [Super Value](https://cshjc.shop/register?code=GadIbTHc) | 51 CNY | 666G | 40 |
+| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 CNY | 600G | 64 |
+| [Qiansumao](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 CNY | 280G | 140 |
+| [Mofei Cloud](https://portal.mofeiyun.com/#/register?code=ugmD3VWT) | 0.5 CNY | 100G | 33 |
 
+- Contact: **leeulen60@gmail.com**
 
+## How to Use Hiddify on iPhone
 
-* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+## 1. Buy a Temporary U.S. Apple ID
 
+- Apple IDs from Mainland China cannot download Hiddify, so a U.S. Apple ID is required.
+- Purchase link: https://idappstore.net/pg/207.html  
+- Price: 1.97 CNY
 
-## How to use the iPhone version
+![hiddify-shadowrocket001.jpg](https://hiddify.me/img/hiddify-shadowrocket001.jpg)
 
-- Open the Apple Store, appstore
+- Use the purchased Apple ID to log in to the App Store.
 
-![hiddify-ios-002](https://hiddify.me/img/hiddify-ios-002.png)
+![hiddify-shadowrocket002.jpg](https://hiddify.me/img/hiddify-shadowrocket002.jpg)
 
-- [Log in with a US ID. If you don't have one, click here to buy one.](https://pay.v2box.pro)
-- Search hiddify
+- Open the App Store.
+- Search for **Hiddify**.
+- This app is free. Tap the cloud icon to download and install.
 
 ![hiddify-ios-003](https://hiddify.me/img/hiddify-ios-003.png)
 
-- This software is free. Click on the small cloud to download and install it.
-
-![hiddify-ios-004](https://hiddify.me/img/hiddify-ios-004.png)
-
-- After installation, open hiddify
+- After installation, open Hiddify.
 
 ![hiddify-ios-005](https://hiddify.me/img/hiddify-ios-005.png)
 
-- Click Allow
+- Tap **Allow**.
 
 ![hiddify-ios-006](https://hiddify.me/img/hiddify-ios-006.png)
 
-- Turn off analysis and set region to United States
-- If you don't set it up, the Internet will be very slow.
+- Disable analytics and set the region to **United States**.
+- If not configured, network performance may be very slow later.
 
 ![hiddify-ios-007](https://hiddify.me/img/hiddify-ios-007.png)
 
-- Click Start to go to the main interface of hiddify
+## 2. Purchase Nodes
 
-![hiddify-ios-008](https://hiddify.me/img/hiddify-ios-008.png)
+- Take **Nongfu Spring Airport** as an example. Open the Nongfu Spring website and register.
 
+![hiddify-shadowrocket003.jpg](https://hiddify.me/img/hiddify-shadowrocket003.jpg)
 
-- Click on the configuration file to add a node
+- Click **Purchase Nodes** and select the package shown below: **15 CNY / 200G, no time limit**.
+
+![hiddify-shadowrocket004.jpg](https://hiddify.me/img/hiddify-shadowrocket004.jpg)
+
+- After successful payment, go to the dashboard, use **One-Click Subscribe**, and copy the link.
+
+![hiddify-shadowrocket005.jpg](https://hiddify.me/img/hiddify-shadowrocket005.jpg)
+
+- Tap **Profiles** and add nodes.
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-009.png)
 
-- Click the plus sign on the software interface to add a node
-- Airport subscription connection is supported here, and the old airports are recommended:[Demon World](https://www.mojie.me/#/register?code=BpCuERz0)、[Baby Cloud](https://bby011.com/#/register?code=8xTTMr2f)
+- Tap the **plus (+)** icon in the app interface to add nodes.
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
 
-- Add subscription connection successfully
-- Test node, you can scan the code to import
+- Go back to the home page and tap **Connect** to start using the network.
 
-![hiddify vpn node](https://hiddify.me/img/hiddify1-en00005.jpg)
-
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0092.png)
-
-- Click Home, then click Connect to use the network
-
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0093.png)
-
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0093.png)
-
-- If you feel the airport is unsafe, you can also use a dedicated node
-- Click the plus sign and scan the QR code to import
-
-![v2box介绍](https://v2box.pro/img/v2box-en00005.jpg)
-
-- [Tutorial hiddify next free node sharing](https://hiddify.me/docs/Tutorial/hiddify-next-free-node-sharing/)
-- [How to use stash on iPhone](https://hiddify.me/docs/Tutorial/How-to-use-stash-on-iPhone/)
-- [Tutorial on using Hiddify Next on Android phones](https://hiddify.me/docs/Tutorial/Tutorial-on-using-Hiddify-Next-on-Android-phones/)
-- [Tutorial on using hiddify next on PC](https://hiddify.me/docs/Tutorial/Tutorial-on-using-hiddify-next-on-PC/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [How to pay with USDT?](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
+- [Hiddify Next free node sharing](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
+- [Android Hiddify Next user guide](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%)
