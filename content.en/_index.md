@@ -53,7 +53,6 @@ Hiddify Next supports multiple platforms, including **Windows, Linux, and macOS*
 | [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 CNY | 600G | 64 |
 | [Qiansumao](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
 | [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 CNY | 280G | 140 |
-| [Mofei Cloud](https://portal.mofeiyun.com/#/register?code=ugmD3VWT) | 0.5 CNY | 100G | 33 |
 
 - Contact: **leeulen60@gmail.com**
 
