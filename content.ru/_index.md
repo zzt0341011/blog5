@@ -53,7 +53,7 @@ Hiddify Next поддерживает несколько платформ, вк�
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 юаней | 600G | 64 |
 | [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 юаней | 512G | 46 |
 | [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 юаней | 280G | 140 |
-| [墨菲云](https://portal.mofeiyun.com/#/register?code=ugmD3VWT) | 0.5 юаня | 100G | 33 |
+
 
 - leeulen60@gmail.com
 
