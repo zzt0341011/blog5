@@ -33,26 +33,16 @@ Hiddify Next supports multiple platforms, including **Windows, Linux, and macOS*
 * After purchasing traffic, there is **no time limit** — it remains valid until the traffic is used up.
 * If a website cannot be accessed, it means it has been blocked; simply switch to another website.
 
-| Name | Price | Traffic | Nodes |
+| Название | Цена | Трафик | Узлы |
 | :--- | :--- | :--- | :--- |
-| [Speed Airport](https://jsjc.cfd/#/register?code=w7rsHzIL) | 8 CNY | 200G | 35 |
-| [North America Airport](https://www.northamericanairport-official-mirror.hair/#/register?code=j2rr2X4T) | 10 CNY | 1000G | 35 |
-| [One Yuan Transit](https://yyzz.ink/#/register?code=mqini9Q0) | 12 CNY | 1 Year | 40 |
-| [996 Cloud](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12 CNY | 1 Year | 42 |
-| [One Fen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 40 |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | 14 CNY | 200G | 41 |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15 CNY | 130G | 48 |
-| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15 CNY | 200G | 32 |
-| [Net Express](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
-| [Loss-Making Airport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
-| [Kitty](https://kitty.su/#/register?code=FodKng1b) | 24 CNY | 1 Year | 42 |
-| [Yuyun Airport](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38 CNY | 300G | 32 |
-| [Ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40 CNY | 100G | 70 |
-| [Super Value](https://cshjc.shop/register?code=GadIbTHc) | 51 CNY | 666G | 40 |
-| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 CNY | 600G | 64 |
-| [Qiansumao](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 CNY | 280G | 140 |
+| [Моцзе](https://1.jnk.ink/L4q20S) | 1 ¥ | 1 ГБ | 30 |
+| [Ванцзи Экспресс](https://1.jnk.ink/ad2RVl) | 7 ¥ | 20 ГБ | 54 |
+| [Нюби](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
+| [Фэйту](https://1.jnk.ink/bbXkiN) | 30 ¥ | 100 ГБ | 80 |
+| [Нунфу Спринг](https://1.jnk.ink/i1fXTMYk) | 45 ¥ | 200 ГБ | 40 |
+| [Баобэй Клауд](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
+| [Фридом Кэт](https://1.jnk.ink/haO8Dr) | 89 ¥ | 200 ГБ | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 ¥ | 1000 ГБ | 82 |
 
 - Contact: **leeulen60@gmail.com**
 
