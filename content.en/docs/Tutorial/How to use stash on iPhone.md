@@ -37,17 +37,16 @@ Supports multiple protocols such as Shadowsocks, ShadowsocksR, Vmess, Socks5, VL
 * Each website provides software installation and usage tutorials.
 * Once you purchase data, there is no time limit — your plan lasts until the data is used up.
 
-| Name                                                              | Price | Data   | Number of Nodes |
-| :---------------------------------------------------------------- | :---- | :----- | :-------------- |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)      | ¥15   | 130 GB | 48              |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)     | ¥15   | 200 GB | 30              |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)             | ¥4.5  | 10 GB  | 42              |
-| [Internet Express](https://快车.com?c=REZUOC)                       | ¥7    | 20 GB  | 50              |
-| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | ¥12   | 200 GB | 43              |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6)                 | ¥13   | 200 GB | 40              |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)    | ¥55   | 600 GB | 61              |
-| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)           | ¥50   | 500 GB | 90              |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)         | ¥98   | 280 GB | 140             |
+| Name | Price | Traffic | Nodes |
+| :--- | :--- | :--- | :--- |
+| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1GB | 30 |
+| [Wangji Express](https://1.jnk.ink/ad2RVl) | ¥7 | 20GB | 54 |
+| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200GB | 31 |
+| [Feitu](https://1.jnk.ink/bbXkiN) | ¥30 | 100GB | 80 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200GB | 40 |
+| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600GB | 64 |
+| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200GB | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000GB | 82 |
 
 
 
