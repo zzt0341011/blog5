@@ -40,17 +40,16 @@
 * На каждом сайте есть инструкции по установке и использованию программ.
 * После покупки трафика срок действия не ограничен — подписка действует, пока не израсходуется весь объем данных.
 
-| Название                                                          | Цена     | Трафик | Количество узлов |
-| :---------------------------------------------------------------- | :------- | :----- | :--------------- |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)      | 15 юаней | 130 ГБ | 48               |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)     | 15 юаней | 200 ГБ | 30               |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)             | 4.5 юаня | 10 ГБ  | 42               |
-| [Internet Express](https://快车.com?c=REZUOC)                       | 7 юаней  | 20 ГБ  | 50               |
-| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12 юаней | 200 ГБ | 43               |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6)                 | 13 юаней | 200 ГБ | 40               |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55 юаней | 600 ГБ | 61               |
-| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)           | 50 юаней | 500 ГБ | 90               |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)         | 98 юаней | 280 ГБ | 140              |
+| Название | Цена | Трафик | Узлы |
+| :--- | :--- | :--- | :--- |
+| [Моцзе](https://1.jnk.ink/L4q20S) | 1 ¥ | 1 ГБ | 30 |
+| [Ванцзи Экспресс](https://1.jnk.ink/ad2RVl) | 7 ¥ | 20 ГБ | 54 |
+| [Нюби](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
+| [Фэйту](https://1.jnk.ink/bbXkiN) | 30 ¥ | 100 ГБ | 80 |
+| [Нунфу Спринг](https://1.jnk.ink/i1fXTMYk) | 45 ¥ | 200 ГБ | 40 |
+| [Баобэй Клауд](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
+| [Фридом Кэт](https://1.jnk.ink/haO8Dr) | 89 ¥ | 200 ГБ | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 ¥ | 1000 ГБ | 82 |
 
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
@@ -58,7 +57,7 @@
 ### Стабильные VPN-узлы из восьми стран – годовая подписка 10 USDT
 
 1. **Цена:** 10 USDT в год. Включает узлы из следующих стран: США, Франция, Великобритания, Германия, Болгария, Сингапур, Япония, Польша.
-2. **Адрес для оплаты:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+2. **Адрес для оплаты:** `0x68AE1215B05Be228A035174db54aC44ebE4364dd`
    **Сеть:** Arbitrum One
 3. Сделайте скриншот страницы с подтверждением успешной оплаты и отправьте его на email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
 4. После получения письма я вышлю вам VPN-узлы.
