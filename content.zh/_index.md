@@ -4,7 +4,7 @@ type: docs
 ---
 ## Hiddify Next 介绍
 
-[Hiddify Next](https://hiddify.com/) 是一款网络代理软件，旨在为用户提供更安全、快速和稳定的网络连接，特别是在受限环境下访问互联网,功能类似于[shadowrocket](https://shadowrokcet.ink/zh)、[v2rayNG](https://getfreevpn.info/zh)、[v2box](https://v2box.pro/zh)和[flclash](https://flclash.xyz/zh)。Hiddify Next 能够根据目标网站和网络内容进行智能分流，帮助用户自动选择最佳的连接方式，以便提升网络访问速度和减少延迟。该软件专注于提供高性能的网络代理服务，支持多种优化手段，确保代理连接的稳定性，适用于各种网络环境。Hiddify Next 支持 V2Ray 协议，能够处理多种网络连接类型，包括 WebSocket、HTTP/2、gRPC、QUIC 等，提供灵活和强大的代理服务。他也支[Shadowsocks、Trojan 、OpenVPN 、WireGuard、hysteria2、 [vless](https://vless.app/zh)、vmess等协议。Hiddify Next 是一款功能全面的网络代理软件，适合对安全性、隐私和网络访问速度有高需求的用户。在网络审查较严格的地区，Hiddify Next 能够帮助用户绕过防火墙，访问被限制的内容。通过智能分流和高效的协议选择，Hiddify Next 还能帮助用户在较慢或不稳定的网络环境中加速访问国际网络。
+[Hiddify Next](https://hiddify.com/) 是一款网络代理软件，旨在为用户提供更安全、快速和稳定的网络连接，特别是在受限环境下访问互联网,功能类似于[shadowrocket](https://shadowrokcet.ink/zh)、[v2rayNG](https://getfreevpn.info/zh)、[v2box](https://v2box.pro/zh)、[clash verge](https://clashvergerev.app/zh)和[flclash](https://flclash.xyz/zh)。Hiddify Next 能够根据目标网站和网络内容进行智能分流，帮助用户自动选择最佳的连接方式，以便提升网络访问速度和减少延迟。该软件专注于提供高性能的网络代理服务，支持多种优化手段，确保代理连接的稳定性，适用于各种网络环境。Hiddify Next 支持 V2Ray 协议，能够处理多种网络连接类型，包括 WebSocket、HTTP/2、gRPC、QUIC 等，提供灵活和强大的代理服务。他也支[Shadowsocks、Trojan 、OpenVPN 、WireGuard、hysteria2、 [vless](https://vless.app/zh)、vmess等协议。Hiddify Next 是一款功能全面的网络代理软件，适合对安全性、隐私和网络访问速度有高需求的用户。在网络审查较严格的地区，Hiddify Next 能够帮助用户绕过防火墙，访问被限制的内容。通过智能分流和高效的协议选择，Hiddify Next 还能帮助用户在较慢或不稳定的网络环境中加速访问国际网络。
 
 ![hiddify-ios-001](https://hiddify.me/img/hiddify-ios-001.png)
 
