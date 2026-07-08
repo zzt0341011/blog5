@@ -4,7 +4,7 @@ type: docs
 ---
 ## Introduction to Hiddify Next
 
-[Hiddify Next](https://hiddify.com/) is a network proxy application designed to provide users with a more secure, faster, and more stable internet connection, especially for accessing the internet in restricted environments. Its functionality is similar to [Shadowrocket](https://shadowrokcet.ink/zh), [v2rayNG](https://getfreevpn.info/zh), [v2box](https://v2box.pro/zh), and [flclash](https://flclash.xyz/zh).  
+[Hiddify Next](https://hiddify.com/) is a network proxy application designed to provide users with a more secure, faster, and more stable internet connection, especially for accessing the internet in restricted environments. Its functionality is similar to [Shadowrocket](https://shadowrokcet.ink/zh), [v2rayNG](https://getfreevpn.info/zh), [v2box](https://v2box.pro/zh),[clash verge](https://clashvergerev.app/en) and [flclash](https://flclash.xyz/zh).  
 
 Hiddify Next can intelligently route traffic based on target websites and network content, helping users automatically choose the optimal connection method to improve browsing speed and reduce latency. The software focuses on delivering high-performance proxy services and supports multiple optimization techniques to ensure stable proxy connections across various network environments.  
 
