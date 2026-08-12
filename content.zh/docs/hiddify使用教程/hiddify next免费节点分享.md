@@ -1,4 +1,4 @@
-## 免费hiddify next节点，更新日期2026-08-05
+## 免费hiddify next节点，更新日期2026-08-12
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -11,12 +11,9 @@
 - 节点列表：
 
 ```
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIk5NLHU4Mzc3XHU1MTcwKG1pYmVpNzcuY29tIFx1N0M3M1x1OEQxRFx1ODI4Mlx1NzBCOVx1NTIwNlx1NEVBQikiLA0KICAiYWRkIjogIjk0LjE1OS4xMDguNDIiLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiNWY3MmYxODAtYjIxYi00YjdhLTg0ODQtMjQwNzU5MDEyNjA0IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJhcGpoZGdneXguY29tIiwNCiAgInBhdGgiOiAiLzVmNzJmMTgwLWIyMWItNGI3YS04NDg0LTI0MDc1OTA5Njc4NSIsDQogICJ0bHMiOiAidGxzIiwNCiAgInNuaSI6ICJhcGpoZGdneXguY29tIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=
-vless://7c74b0e4-f132-5583-4692-622a7d6b71a4@88.218.44.4:8443?encryption=none&security=reality&sni=download.nvidia.com&fp=chrome&pbk=EG3y7UktGRlzSZZ2oXT_YaO2gVP4ca3Xe6AQ0u9A5DQ&type=grpc&authority=&serviceName=TunService&mode=gun#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
-vless://7c74b0e4-f132-5583-4692-622a7d6b71a4@88.218.44.4:443?encryption=none&security=reality&sni=download.nvidia.com&fp=chrome&pbk=EG3y7UktGRlzSZZ2oXT_YaO2gVP4ca3Xe6AQ0u9A5DQ&type=xhttp&path=%2F#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
-vless://5e243126-4a2a-84b6-782a-73b14797fb5f@170.168.97.3:443?encryption=none&security=reality&sni=download.nvidia.com&fp=chrome&pbk=D2SXHZRRYM0WcFChGWd57XB-U73aIsGfMpe2-Gq5XSs&type=xhttp&path=%2F#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
-vless://7c74b0e4-f132-5583-4692-622a7d6b71a4@88.218.44.4:993?encryption=none&flow=xtls-rprx-vision&security=reality&sni=download.nvidia.com&pbk=EG3y7UktGRlzSZZ2oXT_YaO2gVP4ca3Xe6AQ0u9A5DQ&type=tcp&headerType=none#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
-vless://7c74b0e4-f132-5583-4692-622a7d6b71a4@88.218.44.4:443?encryption=none&security=reality&sni=dl.google.com&fp=chrome&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=xhttp&path=%2F&mode=auto#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+vless://2a6b708e-6799-473e-85e9-d4b116c5eedc@31.76.251.127:443?encryption=none&security=tls&sni=31.76.251.127.cdn-one.org&fp=chrome&type=ws&host=31.76.251.127.cdn-one.org&path=%2F10336%2F2GCOqG7bvA#UN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A%2F%2Fa9a.xyz%E3%80%9145
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.125.162:62145?encryption=none&security=none&type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%B4%20%E5%93%A5%E4%BC%A6%E6%AF%94%E4%BA%9A%20%7C%20COL
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIExby3h5X210bSAyIiwNCiAgImFkZCI6ICIyMDEuMjJjODozMmQ3OjFhOTo6MiIsDQogICJwb3J0IjoiaTMzMzg4IiwNCiAgImlkIjoia3NhOTY2ZDIwLTdiOWQtNDhjYy1iYTJjLThkMzgxNjFiNmQzYSIsDQogICJhaWQiOiAiMCIsDQogICJuZXQiOiAiaXV0byIsDQogICJ0eXBlIjoia3M2IiwNCiAgInh0bHMiOiAitLS0IiwNCiAgImFna3pCIjoiaUxA0KICAiYGF0YSI6ICIvZ2l0aViLmcNvbmS9BbHzpjk9OTktbmV3cGFjL2ZhbnpYW5nIiwNCiAgInRscyI6IigiLA0KICAic25pIjoiaSIsDQogICJhbHBuIjoiaSIsDQogICJmcCI6IiANCn0=
 ```
 
 ## 机场推荐
