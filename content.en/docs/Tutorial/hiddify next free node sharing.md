@@ -1,4 +1,4 @@
-## Free hiddify next Nodes, Updated 2026-08-19
+## Free hiddify next Nodes, Updated 2026-08-25
 
 ### Free nodes, tested and available on the same day, just import them into the hiddify next client to use
 
@@ -13,18 +13,18 @@
 * Node list
 
 ```
-vless://41f4cb15-5a3f-3934-89fe-b4177146adf4@192.3.118.133:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=u643766u75eebf99s2316.kukuss.top&fp=firefox&type=tcp&headerType=none#vless-730458271
-vless://be154d71-04ca-4389-8a89-d14219b25cd7@yebm-1936hwy.revora.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=chrome&pbk=kwZBG2HBA1WN4eZW1GK0D9OVC4TPEs5J-ZeeBA2bVBw&sid=08f1620e7ad50ca8&type=tcp&headerType=none#vless-696792930
-vless://e1497c37-4943-4b99-918b-ee52a0976d29@162.128.69.118:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=edge&pbk=l7JQh1wolRUB1fiUDIMjbgKksM2hMfQaOr4yeFUZLQk&sid=905354e3cbb8e2fb&type=tcp&headerType=none#vless-724632787
-vless://e1497c37-4943-4b99-918b-ee52a0976d29@zhci-1936eeu.solvera.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=chrome&pbk=l7JQh1wolRUB1fiUDIMjbgKksM2hMfQaOr4yeFUZLQk&sid=905354e3cbb8e2fb&type=tcp&headerType=none#vless-701346462
-vless://41f4cb15-5a3f-3934-89fe-b4177146adf4@s2317.okgfwbackxyz.xyz:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=u643766u75eebf99s2316.kukuss.top&fp=firefox&type=tcp&headerType=none#vless-730458272
-hysteria2://1427eb10-7529-4d38-a6a2-01b337868b37@hk2.xiaoliyu.cyou:4433?insecure=1#hysteria2-720765045
-vless://423b1d79-08c4-403f-9d5e-c541f791b55f@5.253.28.189:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=asia.cendora.ru&fp=firefox&pbk=eaRNeC8fccrx0nBNvBpAXZgK4m4FxfnQ-t0W7NOM7mU&sid=e53048e82bb20077&type=tcp&headerType=none#vless-724531982
-vless://41f4cb15-5a3f-3934-89fe-b4177146adf4@s2318.okgg.top:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=u643766u75eebf99s2316.kukuss.top&fp=firefox&type=tcp&headerType=none#vless-730458275
-hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia1.unlimited-access.ru:443?sni=hy2-latvia1.unlimited-access.ru&insecure=0#hysteria2-745560343
-ss://YWVzLTI1Ni1nY206alNVN2JHS3VwUTk2WUZ2Zg%3D%3D@139.180.133.90:443#shadowsocks-717969031
-vless://caec0d8d-ab2f-4247-b97d-7fb1a34ab195@180.178.60.254:10000?encryption=none&security=none&type=tcp&headerType=none#vless-689161628
 
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K3N2SksvQVpxaytsZEppem1iYzdOakNjdzRJVDJ2SkllR2pUVWQ5SEFIaz0%3D@129.146.127.73:50356#shadowsocks-892427162
+vless://3e5cc22b-a471-412d-bf84-6da9c929a0d9@151.242.169.44:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=frantax.my3cx.de&fp=firefox&pbk=oXYB-DXrI08UVBRFq8MERP36betSSd7Yb6MLN88F2R4&sid=f6b5862c1f73ab80&type=tcp&headerType=none&host=frantax.my3cx.de#vless-909630523
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6d09OZHFEb0wyRmZ2VEdqL1NCL0pDMGwyRkROeWhxTnV1Z0UrcCt5MFJGST0%3D@129.151.93.47:61312#shadowsocks-919282415
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cFFTRS9KTkNiVFR3ZzlDQThtOXVBVzMwYXZrUzZJTFdQVXNYWkI4TDNDMD0%3D@89.168.121.246:59924#shadowsocks-919282417
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEdSZU5zQ3Q1UkFDblVscUdYNEx2MjVyU216SmVzTHFtMXpkZzVNMjVXWT0%3D@152.70.61.167:45819#shadowsocks-892427167
+hysteria2://023c40e3394dd2c2f1b5d12556db2a6f@38.180.190.215:50160?sni=speedtest.tinkoff.ru&insecure=1#hysteria2-918221102
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@162.159.43.187:80?encryption=none&security=none&sni=8nj2r.2k8t.f88.hh.vavava.kdns.fr&type=ws&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560security%3Dtls#vless-897227760
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NUs0bUY2WmNJdzNHTThmTkdOMlkxSEQzczV1ZGtmSEh1R1A5Q2Rma3ZJRT0%3D@143.47.181.8:45819#shadowsocks-919282413
+vless://699ce9a1-abbb-4525-988e-b940381352e8@itproxy3.lockdwn.com:443?encryption=none&security=none&sni=itproxy3.lockdwn.com&type=ws&path=%2F#vless-909630627
+hysteria2://6203363b-6c41-4558-b503-526c5c949822@edge.nordcache.ru:9443?sni=edge.nordcache.ru&insecure=0#hysteria2-897459495
+hysteria2://b4c65d3711d27d46f32263f1dd9caf48@151.145.65.190:50160?sni=www.bing.com&insecure=1#hysteria2-862491530
 ```
 
 ## Recommended VPN Providers
