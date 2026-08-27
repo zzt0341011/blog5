@@ -1,123 +1,119 @@
 ---
-title: Hiddify Next क्रॉस-प्लेटफ़ॉर्म प्रॉक्सी टूल
-type: docs
+title: "Hiddify Next: Cross-Platform Proxy Tool Guide"
+description: "Learn about Hiddify Next, supported platforms, download options, iPhone setup, proxy subscription configuration, and recommended services."
+keywords: ["Hiddify Next", "Hiddify iPhone", "Hiddify iOS", "Hiddify download", "Hiddify tutorial", "iPhone proxy"]
 ---
-## Hiddify Next का परिचय
 
-[Hiddify Next](https://hiddify.com/) एक नेटवर्क प्रॉक्सी सॉफ़्टवेयर है, जिसका उद्देश्य उपयोगकर्ताओं को अधिक सुरक्षित, तेज़ और स्थिर इंटरनेट कनेक्शन प्रदान करना है, विशेष रूप से प्रतिबंधित वातावरण में इंटरनेट तक पहुँच के लिए। इसकी कार्यक्षमता [Shadowrocket](https://shadowrokcet.ink/zh)、[v2rayNG](https://getfreevpn.info/zh)、[v2box](https://v2box.pro/zh) और [FLClash](https://flclash.xyz/zh) के समान है।
+## Introduction to Hiddify Next
 
-Hiddify Next लक्षित वेबसाइटों और नेटवर्क सामग्री के आधार पर बुद्धिमान ट्रैफ़िक विभाजन करता है, जिससे उपयोगकर्ता अपने आप सर्वोत्तम कनेक्शन विधि चुन सकते हैं। इससे नेटवर्क एक्सेस की गति बढ़ती है और विलंब (latency) कम होता है। यह सॉफ़्टवेयर उच्च-प्रदर्शन नेटवर्क प्रॉक्सी सेवाएँ प्रदान करने पर केंद्रित है, कई प्रकार के अनुकूलन का समर्थन करता है और विभिन्न नेटवर्क वातावरणों में कनेक्शन की स्थिरता सुनिश्चित करता है।
+[Hiddify Next](https://hiddify.com/) is a network proxy application designed to provide users with safer, faster, and more stable network connections, especially in restricted network environments. Its features are similar to [Shadowrocket](https://shadowrokcet.ink/zh), [v2rayNG](https://getfreevpn.info/zh), [V2Box](https://v2box.pro/zh), [Clash Verge](https://clashvergerev.app/zh), and [FlClash](https://flclash.xyz/zh).
 
-Hiddify Next V2Ray प्रोटोकॉल का समर्थन करता है और WebSocket, HTTP/2, gRPC, QUIC जैसे कई नेटवर्क कनेक्शन प्रकारों को संभाल सकता है। इसके अलावा यह Shadowsocks、Trojan、OpenVPN、WireGuard、hysteria2、[VLESS](https://vless.app/zh)、VMess आदि प्रोटोकॉल को भी सपोर्ट करता है।
+Hiddify Next can intelligently route traffic based on the destination website and network content, helping users automatically select an appropriate connection method to improve access speed and reduce latency. The software focuses on high-performance proxy services and supports multiple optimization methods to improve connection stability across different network environments.
 
-Hiddify Next एक पूर्ण-विशेषताओं वाला नेटवर्क प्रॉक्सी सॉफ़्टवेयर है, जो सुरक्षा, गोपनीयता और नेटवर्क गति की उच्च मांग रखने वाले उपयोगकर्ताओं के लिए उपयुक्त है। कड़े इंटरनेट सेंसरशिप वाले क्षेत्रों में, यह उपयोगकर्ताओं को फ़ायरवॉल को बायपास करने और प्रतिबंधित सामग्री तक पहुँचने में मदद करता है। बुद्धिमान ट्रैफ़िक विभाजन और कुशल प्रोटोकॉल चयन के माध्यम से, Hiddify Next धीमे या अस्थिर नेटवर्क वातावरण में भी अंतरराष्ट्रीय इंटरनेट एक्सेस को तेज़ कर सकता है।
+Hiddify Next supports V2Ray protocols and multiple connection types, including WebSocket, HTTP/2, gRPC, and QUIC. It also supports Shadowsocks, Trojan, OpenVPN, WireGuard, Hysteria2, [VLESS](https://vless.app/zh), and VMess protocols.
+
+Hiddify Next is a feature-rich network proxy application suitable for users who require security, privacy, and fast network access. In regions with strict network restrictions, Hiddify Next can help users access restricted content. Through intelligent traffic routing and efficient protocol selection, it can also improve access to international websites when the network is slow or unstable.
 
 ![hiddify-ios-001](https://hiddify.me/img/hiddify-ios-001.png)
 
-## Hiddify Next किन प्लेटफ़ॉर्मों का समर्थन करता है
+## Which platforms does Hiddify Next support?
 
-Hiddify Next कई प्लेटफ़ॉर्मों का समर्थन करता है, जिनमें Windows、Linux और macOS शामिल हैं, और यह विभिन्न ऑपरेटिंग सिस्टम उपयोगकर्ताओं के लिए उपयुक्त है।
+Hiddify Next supports multiple platforms, including Windows, Linux, and macOS, making it suitable for users on different operating systems.
 
-## Hiddify Next डाउनलोड लिंक
+## Hiddify Next Download Links
 
-| क्रम संख्या | प्लेटफ़ॉर्म | सॉफ़्टवेयर नाम | डाउनलोड लिंक | सॉफ़्टवेयर कोर |
+| No. | Platform | Software | Download | Core |
 |---|---|---|---|---|
-| 1 | Android | Hiddify Next | [डाउनलोड करें](https://pan1.mene.lol/s/M3of6) | Hiddify |
-| 2 | Windows | Hiddify Next | [डाउनलोड करें](https://pan1.mene.lol/s/jOAia) | Hiddify |
-| 3 | iOS | Stash | [डाउनलोड करें](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) | Stash |
-| 4 | macOS | Hiddify Next | [डाउनलोड करें](https://pan1.mene.lol/s/1lLiX) | Hiddify |
+| 1 | Android | Hiddify Next | [Download](https://pan1.mene.lol/s/M3of6) | Hiddify |
+| 2 | Windows | Hiddify Next | [Download](https://pan1.mene.lol/s/jOAia) | Hiddify |
+| 3 | iOS | Stash | [Download](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) | Stash |
+| 4 | Mac | Hiddify Next | [Download](https://pan1.mene.lol/s/1lLiX) | Hiddify |
 
-## प्रॉक्सी सेवा प्रदाता अनुशंसा
+## Recommended Proxy Services
 
-* नीचे दिए गए प्रॉक्सी प्रदाता ट्रैफ़िक-आधारित भुगतान का उपयोग करते हैं  
-* ट्रैफ़िक खरीदने के बाद, समय की कोई सीमा नहीं होती — जब तक ट्रैफ़िक समाप्त न हो जाए  
-* यदि वेबसाइट उपलब्ध नहीं है, तो इसका अर्थ है कि वह ब्लॉक हो चुकी है, कृपया किसी अन्य वेबसाइट का चयन करें  
+* The proxy services below charge according to traffic usage, and their websites provide software installation and usage tutorials.
+* Purchased traffic does not expire and remains available until it is used up.
+* If a website cannot be accessed, it may no longer be available from your network. You can try another service.
 
-| नाम | कीमत | ट्रैफ़िक | नोड्स की संख्या |
+| Name | Price | Traffic | Nodes |
 | :--- | :--- | :--- | :--- |
-| 极速机场 | 8 युआन | 200GB | 35 |
-| 北美机场 | 10 युआन | 1000GB | 35 |
-| 一元中转 | 12 युआन | 1 वर्ष | 40 |
-| 996云 | 12 युआन | 1 वर्ष | 42 |
-| 一分 | 12 युआन | 100GB | 40 |
-| 牛逼 | 14 युआन | 200GB | 41 |
-| 魔戒 | 15 युआन | 130GB | 48 |
-| Speedy | 15 युआन | 100GB | 42 |
-| 农夫山泉 | 15 युआन | 200GB | 32 |
-| 网际快车 | 16 युआन | 100GB | 54 |
-| 赔钱机场 | 19 युआन | 1000GB | 37 |
-| Kitty | 24 युआन | 1 वर्ष | 42 |
-| 渔云机场 | 38 युआन | 300GB | 32 |
-| Ofopp | 40 युआन | 100GB | 70 |
-| 超实惠 | 51 युआन | 666GB | 40 |
-| 宝贝云 | 55 युआन | 600GB | 64 |
-| 千速猫 | 68 युआन | 512GB | 46 |
-| 奈云 | 98 युआन | 280GB | 140 |
-| 墨菲云 | 0.5 युआन | 100GB | 33 |
+| [魔戒](https://1.jnk.ink/L4q20S) | RMB 1 | 1 GB | 30 |
+| [网际快车](https://1.jnk.ink/ad2RVl) | RMB 7 | 20 GB | 54 |
+| [牛逼](https://1.jnk.ink/LYet7x) | RMB 14 | 200 GB | 31 |
+| [飞兔](https://1.jnk.ink/bbXkiN) | RMB 30 | 100 GB | 80 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk) | RMB 45 | 200 GB | 40 |
+| [宝贝云](https://1.jnk.ink/xxPwfy) | RMB 55 | 600 GB | 64 |
+| [自由猫](https://1.jnk.ink/haO8Dr) | RMB 89 | 200 GB | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | RMB 99 | 1000 GB | 82 |
 
-- संपर्क ईमेल: **leeulen60@gmail.com**
+- leeulen60@gmail.com
 
-## iPhone पर Hiddify का उपयोग कैसे करें
+## How to Use Hiddify on iPhone
 
-## 1. अस्थायी अमेरिकी Apple ID खरीदें
-- मुख्यभूमि चीन के Apple ID से Hiddify डाउनलोड नहीं किया जा सकता, इसलिए एक अमेरिकी Apple ID की आवश्यकता होती है  
+## 1. Purchase a Temporary US Apple ID
 
-- खरीद वेबसाइट: https://idappstore.net/pg/207.html  
-- कीमत: 1.97 युआन  
+- Mainland China Apple IDs cannot download Hiddify, so a US Apple ID is required.
+
+- Purchase URL: https://idappstore.net/pg/207.html
+- Price: RMB 1.97
 
 ![hiddify-shadowrocket001.jpg](https://hiddify.me/img/hiddify-shadowrocket001.jpg)
 
-- खरीदे गए Apple ID का उपयोग करके App Store में लॉगिन करें  
+- Sign in to the App Store using the purchased Apple ID.
 
 ![hiddify-shadowrocket002.jpg](https://hiddify.me/img/hiddify-shadowrocket002.jpg)
 
-- Apple App Store खोलें  
-- “Hiddify” खोजें  
-- यह सॉफ़्टवेयर निःशुल्क है, डाउनलोड और इंस्टॉल करने के लिए क्लाउड आइकन पर टैप करें  
+- Open the Apple App Store.
+- Search for Hiddify.
+- The app is free. Tap the cloud icon to download and install it.
 
 ![hiddify-ios-003](https://hiddify.me/img/hiddify-ios-003.png)
 
-- इंस्टॉल होने के बाद, Hiddify खोलें  
+- After installation, open Hiddify.
 
 ![hiddify-ios-005](https://hiddify.me/img/hiddify-ios-005.png)
 
-- “अनुमति दें” पर टैप करें  
+- Tap Allow.
 
 ![hiddify-ios-006](https://hiddify.me/img/hiddify-ios-006.png)
 
-- एनालिटिक्स बंद करें और क्षेत्र को **संयुक्त राज्य अमेरिका** पर सेट करें  
-- यदि ऐसा नहीं किया गया, तो बाद में इंटरनेट उपयोग बहुत धीमा हो सकता है  
+- Disable analytics and set the region to the United States.
+- According to the source instructions, this setting is recommended to avoid slow network access later.
 
 ![hiddify-ios-007](https://hiddify.me/img/hiddify-ios-007.png)
 
-## 2. नोड्स खरीदें
+## 2. Purchase a Proxy Subscription
 
-- उदाहरण के तौर पर “农夫山泉” प्रॉक्सी सेवा का उपयोग करें और रजिस्ट्रेशन करें  
+- Using 网际快车 as an example, [click here to open 农夫山泉](https://1.jnk.ink/ad2RVl) and register.
 
-![hiddify-shadowrocket003.jpg](https://hiddify.me/img/hiddify-shadowrocket003.jpg)
+![hiddify-kuaiche-1001.jpg](https://hiddify.me/img/hiddify-kuaiche-1001.jpg)
 
-- “नोड्स खरीदें” पर क्लिक करें और नीचे दिखाया गया प्लान चुनें: 15 युआन / 200GB (समय सीमा नहीं)  
+- Click to purchase a proxy plan and find the package shown below: RMB 6.8 for 20 GB with no time limit.
 
-![hiddify-shadowrocket004.jpg](https://hiddify.me/img/hiddify-shadowrocket004.jpg)
+![hiddify-kuaiche-1002.jpg](https://hiddify.me/img/hiddify-kuaiche-1002.jpg)
 
-- भुगतान सफल होने के बाद, डैशबोर्ड खोलें, “वन-क्लिक सब्सक्रिप्शन” चुनें और लिंक कॉपी करें  
+- After successful payment, open User Guide → Universal Subscription and copy the subscription link.
 
-![hiddify-shadowrocket005.jpg](https://hiddify.me/img/hiddify-shadowrocket005.jpg)
+![hiddify-kuaiche-1003.jpg](https://hiddify.me/img/hiddify-kuaiche-1003.jpg)
 
-- “कॉन्फ़िगरेशन फ़ाइल” पर क्लिक करें और नोड्स जोड़ें  
+- Tap Configuration Files and add the node.
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-009.png)
 
-- सॉफ़्टवेयर इंटरफ़ेस में “+” बटन पर टैप करके नोड्स जोड़ें  
+- Tap the plus button in the app interface to add the node.
 
 ![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
 
-- होम पेज पर जाएँ और “कनेक्ट” पर टैप करें, अब नेटवर्क का उपयोग किया जा सकता है  
+- You can see that this service provides many nodes and, according to the source, the connections are very stable.
 
-- [USDT से भुगतान कैसे करें?](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
+![hiddify-kuaiche-1003.jpg](https://hiddify.me/img/hiddify-kuaiche-1004.jpg)
 
-- [Hiddify Next निःशुल्क नोड्स साझा](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
-- [Android पर Hiddify Next उपयोग गाइड](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
-- [कंप्यूटर पर Hiddify Next उपयोग गाइड](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
-- [iPhone पर Stash उपयोग गाइड](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
+- Return to the Home page, then tap Connect to start using the network.
 
+![hiddify-kuaiche-1005.jpg](https://hiddify.me/img/hiddify-kuaiche-1005.jpg)
+
+- [How to pay with USDT?](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
+- [Hiddify Next free node sharing](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/hiddify-next%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
+- [Hiddify Next tutorial for Android phones](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BAhiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [How to use Hiddify Next on a computer](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E7%94%B5%E8%84%91%E7%89%88hiddify-next%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [How to use Stash on iPhone](https://hiddify.me/zh/docs/hiddify%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/iphone%E6%89%8B%E6%9C%BAstash%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
