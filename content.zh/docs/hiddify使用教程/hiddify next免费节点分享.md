@@ -1,4 +1,4 @@
-## 免费hiddify next节点，更新日期2026-09-03
+## 免费hiddify next节点，更新日期2026-09-11
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -11,18 +11,13 @@
 - 节点列表：
 
 ```
-
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@www.asda.com:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563327
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@cf.130519.xyz:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563326
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@cu.877774.xyz:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563224
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@www.police.uk:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563335
-hysteria2://6f716a3e-2843-4930-94ab-d21af3b4927f@forever.h4ck.me:443?sni=forever.h4ck.me&insecure=0#hysteria2-658428989
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@143.47.177.80:62145?encryption=none&security=none&type=tcp&headerType=none#vless-1092908854
-vless://dabb9a19-03ab-4cdf-8963-d3c45eb0f80d@217.179.221.133:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=uk1.kovsh.lol&fp=firefox&pbk=s0ypPx0AL3k2KOk74tbm-aE-i7eIR_MYVzfLHZeLaUk&sid=2e124af254a65e7c&type=tcp&headerType=none#vless-1095008372
-hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.171:8443?sni=hopp-netherland-new.dynuddns.net&insecure=1#hysteria2-1045025838
-hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.166:8443?sni=hopp-netherland-new.dynuddns.net&insecure=1#hysteria2-1014472590
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@104.18.42.132:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563334
-hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.173:8443?sni=hopp-netherland-new.dynuddns.net&insecure=1#hysteria2-1045026815
+vless://fb67fd37-8d41-43a9-a093-c0b807fc5299@95.163.232.171:14443?encryption=none&security=tls&sni=pr-media.pepro.site&fp=chrome&type=ws&path=%2Fws#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&alpn=h2&fp=chrome&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
+vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&alpn=h2&fp=firefox&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%226%22%2C%22hKeepAlivePeriod%22%3A12%7D%2C%22headers%22%3A%7B%22User-Agent%22%3A%22Mozilla%2F5.0%28WindowsNT10.0%3BWin64%3Bx64%29AppleWebKit%2F537.36%28KHTML%2ClikeGecko%29Chrome%2F101.0.4951.67Safari%2F537.36%22%7D%7D#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+socks://dGVzdDEyMzp0ZXN0MTIz@104.168.249.36:1080#%F0%9F%87%BA%F0%9F%87%B8US_517%7C338KB%2Fs%2001
+ss://YWVzLTI1Ni1nY206NzgyMzVlN2RjNTVlOWFkMQ%3D%3D@132.243.255.3:30111#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20%40Raydikalx%20%7C%20F17BBE
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZWQwYWYxYzQxMzg2MWZm@194.77.229.56:12007#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40Raydikalx%20%7C%20EA3BF3
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RlJaWGM1aDNrWEdLQ0svNlgwQ1haT1VEalFZUGw1TUxBMFNIMTJvbWd4UT0%3D@129.146.122.135:50356#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%2064115F
 ```
 
 ## 机场推荐
