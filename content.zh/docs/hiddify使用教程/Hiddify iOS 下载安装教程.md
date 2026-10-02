@@ -23,15 +23,17 @@ Hiddify 在 iOS 平台免费安装，但在中国、缅甸、伊朗、俄罗斯�
 - 友情提示：部分 ID 可能失效，更换即可
 - 下载完应用后请立即退出苹果账号
 - 请务必在 **App Store** 登录，不要在系统设置中登录
-- 最后更新时间：2026年9月9日
+- 最后更新时间：2026年10月02日
 
-| 账号 | 密码 |
-|------|------|
-| 13840856408@163.com | beTra9FeSF |
-| sh3298809@126.com | YJQkkKF3MF |
-| arwinionescu@hotmail.com | PAZP7Pke9p |
-| tisacantara@hotmail.com | vU4RrgJxnS |
-| quodonnell@gmail.com | Dd10096da |
+```
+miastnley@gmail.com ---- Dd13c8e6d
+18562556274@163.com ---- sU7eaDtGze
+13676850183@163.com ---- xMnB7z8abv
+orprobeso50@outlook.com ---- 6EJG1crZbk
+13879513852@163.com ---- 6Vdws5f73Q
+rowenawoodard246042b@icloud.com ---- BgW5juwnAt
+madelyncravenlgzx5364@gmail.com ---- vN151Vd7Dy
+```
 
 ### 2. 购买成品美国苹果 ID
 
