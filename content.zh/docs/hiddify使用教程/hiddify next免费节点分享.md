@@ -1,4 +1,4 @@
-## 免费hiddify next节点，更新日期2026-10-02
+## 免费hiddify next节点，更新日期2026-10-14
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -11,16 +11,16 @@
 - 节点列表：
 
 ```
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@us51.mech-pro.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=firefox&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1616318594
-hysteria2://6a3fe9d0-0d68-4f29-ae99-5771d4217a45@de1.xiaoliyu.cyou:4433?insecure=0#hysteria2-860755858
-hysteria2://6c077487-06af-4fb1-9e46-d485d98f0a31@108.181.5.106:51285?sni=www.bing.com&insecure=1#hysteria2-1551565781
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@us51.mech-pro.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=chrome&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1622576049
-vless://4b21fbc7-00c2-4665-9788-02153832f9e5@v2ray.aizgl.com:443?encryption=none&security=tls&sni=v2ray.aizgl.com&fp=chrome&type=ws&host=v2ray.aizgl.com&path=%2Fxray-ws#vless-1622198361
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@140.150.227.51:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=chrome&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1626685824
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@us51.mech-pro.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=safari&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1622604238
-vless://061117df-44af-48d5-8f3b-09c88c1874e5@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&alpn=http%2F1.1&fp=chrome&type=ws&host=adheres-scruple.quick-cdn.net&path=%2Fws#vless-1618538639
-hysteria2://9Me_Jx935gnHx13_Nx45M_NYXe037js_Be4z@162.249.127.146:8443?sni=hop-germany-september.dynuddns.com&insecure=0#hysteria2-1612536875
-hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@77.74.123.104:8443?sni=grape-test-italy.dynuddns.net&insecure=1#hysteria2-1617548076
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlRXIFx1RDgzQ1x1RERGOVx1RDgzQ1x1RERGQyB8IEBSYXlkaWthbHggfCBDMDgxM0UiLA0KICAiYWRkIjogImZ1anJkdC5kNmY1NGhkMWouY2MiLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiZDg3N2RjNmYtNzMyMy00YjQ3LWE3ZGQtMTQyMjhjYmFlODU0IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJmdWpyZHQuZDZmNTRoZDFqLmNjIiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAidGxzIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIkZSIFx1RDgzQ1x1RERFQlx1RDgzQ1x1RERGNyB8IEBSYXlkaWthbHggfCAzQkU2MDMiLA0KICAiYWRkIjogIjIwMDE6YmM4OjMyZDc6MWE5OjozIiwNCiAgInBvcnQiOiAiMTg5MDEiLA0KICAiaWQiOiAiM2E5NjZkMjAtN2I5ZC00OGNjLWJhMmMtOGQzODE2MWI2ZDNhIiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICIiLA0KICAicGF0aCI6ICIvZ2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5nIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
+ss://YWVzLTEyOC1nY206ODU1OTBiZDItODA3Yi00OWI5LWFmMjAtMTEwMWMxOGI5ZWRh@ruot.ayucloudservices.nl:35031#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%2057A1E6
+ss://YWVzLTEyOC1nY206ODU1OTBiZDItODA3Yi00OWI5LWFmMjAtMTEwMWMxOGI5ZWRh@ruot.ayucloudservices.nl:40022#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%209EA41D
+hysteria2://6656cc0a-5908-4d04-a436-64f5843c0c7a@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@finkawwwbroy5.qcloud.surf:20326?sni=finkawwwbroy5.qcloud.surf&alpn=h3&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://4ad3dbf5-2005-4d96-b56c-a0ca9905cab6@finkawwwbroy5.qcloud.surf:20326?sni=finkawwwbroy5.qcloud.surf&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://6656cc0a-5908-4d04-a436-64f5843c0c7a@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&alpn=h3&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://8bd04756-3beb-4348-82c9-d35453df50ce@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
 ```
 
 ## 机场推荐
