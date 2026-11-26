@@ -26,13 +26,24 @@ Hiddify 在 iOS 平台免费安装，但在中国、缅甸、伊朗、俄罗斯�
 - 最后更新时间：2026年10月02日
 
 ```
-miastnley@gmail.com ---- Dd13c8e6d
-18562556274@163.com ---- sU7eaDtGze
-13676850183@163.com ---- xMnB7z8abv
-orprobeso50@outlook.com ---- 6EJG1crZbk
-13879513852@163.com ---- 6Vdws5f73Q
-rowenawoodard246042b@icloud.com ---- BgW5juwnAt
-madelyncravenlgzx5364@gmail.com ---- vN151Vd7Dy
+| 账号 (Email) | 密码 (Password) |
+| --- | --- |
+| rosskennedyjreg5953@gmail.com | De1Hm1h7a9 |
+| 15994156588@163.com | NcdPUeCn8R |
+| qfpcwzp942@163.com | mxhp8mP9BJ |
+| 13840856408@163.com | beTra9FeSF |
+| owengkmkmoreno@hotmail.com | 9dEHlMC& |
+| arwinionescu@hotmail.com | PAZP7Pke9p |
+| 18389589711@163.com | a67ZFTZKQ1 |
+| 18603998568@163.com | ZXxevF2stk |
+| kwopigk3809@163.com | Dd128c2e6 |
+| nsw1211@126.com | CpZ5SkyzyV |
+| bradtnrosalbav39153@gmail.com | 6jRNZT41Bm |
+| 18345182445@163.com | hyvQu2A1gs |
+| 13676850183@163.com | ZdqzPC9ZDj |
+| stevensnjjt1@gmail.com | FP5a6bmVH4 |
+| vidalrajn@hotmail.com | btxVUG2kZc |
+
 ```
 
 ### 2. 购买成品美国苹果 ID
