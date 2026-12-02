@@ -17,10 +17,11 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 | 序  号 | 平  台 | 软件名称 | 下载地址 | 软件内核 |
 |---|---|---|---|---|
-| 1 | 安 卓 | hiddify next | [点击下载](https://pan1.mene.lol/s/M3of6) | hiddify |
-| 2 | windows | hiddify next | [点击下载](https://pan1.mene.lol/s/jOAia) | hiddify |
-| 3 | ios | stash | [点击下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)  | stash |
-| 4 | mac | hiddify next | [点击下载](https://pan1.mene.lol/s/1lLiX) | hiddify |
+| 1 | 安 卓 | hiddify next | [点击下载](https://pan1.mene.lol/s/dAnFO) | hiddify |
+| 2 | windows | hiddify next | [点击下载](https://pan1.mene.lol/s/E9JFk) | hiddify |
+| 3 | ios | hiddify next | [点击下载](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532)  | hiddify |
+| 4 | mac | hiddify next | [点击下载](https://pan1.mene.lol/s/5N6Ta) | hiddify |
+| 5 | linux | hiddify next | [点击下载](https://pan1.mene.lol/s/gkKH0) | hiddify |
 
 ## 机场推荐
 
