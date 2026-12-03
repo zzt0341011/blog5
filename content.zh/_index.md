@@ -85,7 +85,7 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 ## 2、购买节点
 
-- 以网际快车机场为例，[点击打开农夫山泉机场](https://1.jnk.ink/ad2RVl)，进行注册
+- 以网际快车机场为例，[点击打开网际快车机场](https://1.jnk.ink/ad2RVl)，进行注册
 
 ![hiddify-shadowrocket003.jpg](https://hiddify.me/img/hiddify-wangji-2001.png)
 
