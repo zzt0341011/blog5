@@ -97,18 +97,16 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 ![hiddify-shadowrocket005.jpg](https://hiddify.me/img/hiddify-wangji-2003.png)
 
-- 点击配置文件，添加节点
+- 点击右上角加号--粘贴板
 
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-009.png)
-
-- 点击软件界面的加号，添加节点
+![hiddify-ios-009](https://hiddify.me/img/hiddify-wangji-2004.png)
 
 
-![hiddify-ios-009](https://hiddify.me/img/hiddify-ios-0091.png)
 
 
 
 - 点击主页，再点击连接，即可使用网络
+- 点击下方连接信息，可选择更多节点
 
 
 
