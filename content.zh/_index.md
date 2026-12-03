@@ -50,10 +50,10 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 ## 1、购买临时美国id
 - 大陆的苹果id不能下载hiddify，所以需要一个美国苹果id
 
-- 购买网址：https://idappstore.net/pg/207.html
-- 价格：1.97元
+- 购买网址：[https://shop.bnb.lat/products/apple-id-us](https://shop.bnb.lat/products/apple-id-us)
+- 价格：8元
 
-![hiddify-shadowrocket001.jpg](https://hiddify.me/img/hiddify-shadowrocket001.jpg)
+![hiddify-shadowrocket001.jpg](https://hiddify.me/img/hiddify-appleid-001.png)
 
 - 使用购买的苹果id，登录appstore
 
