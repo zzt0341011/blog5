@@ -47,7 +47,7 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 ## iphone版hiddify使用方法
 
-## 1、购买临时美国id
+## 1、购买永久美国id
 - 大陆的苹果id不能下载hiddify，所以需要一个美国苹果id
 
 - 购买网址：[https://shop.bnb.lat/products/apple-id-us](https://shop.bnb.lat/products/apple-id-us)
@@ -85,17 +85,17 @@ Hiddify Next 支持多种平台，包括 Windows、Linux 和 macOS，适合不�
 
 ## 2、购买节点
 
-- 以农夫山泉机场为例，点击打开农夫山泉机场，进行注册
+- 以网际快车机场为例，[点击打开农夫山泉机场](https://1.jnk.ink/ad2RVl)，进行注册
 
-![hiddify-shadowrocket003.jpg](https://hiddify.me/img/hiddify-shadowrocket003.jpg)
+![hiddify-shadowrocket003.jpg](https://hiddify.me/img/hiddify-wangji-2001.png)
 
-- 点击购买节点，找到下图套餐，15元200G不限时间
+- 点击购买节点，找到下图套餐，6.8元20G不限时间
 
-![hiddify-shadowrocket004.jpg](https://hiddify.me/img/hiddify-shadowrocket004.jpg)
+![hiddify-shadowrocket004.jpg](https://hiddify.me/img/hiddify-wangji-2002.png)
 
-- 付款成功以后，点击仪表盘，一键订阅，复制链接
+- 付款成功以后，点击使用教程，万能订阅订阅，复制链接
 
-![hiddify-shadowrocket005.jpg](https://hiddify.me/img/hiddify-shadowrocket005.jpg)
+![hiddify-shadowrocket005.jpg](https://hiddify.me/img/hiddify-wangji-2003.png)
 
 - 点击配置文件，添加节点
 
